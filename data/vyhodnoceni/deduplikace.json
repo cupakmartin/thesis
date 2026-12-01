@@ -1,0 +1,7084 @@
+{
+ "seed_kalibrace": 20260817,
+ "seed_test": 20260818,
+ "pocet_zaznamu": 5000,
+ "prekryv_dilu": 3522,
+ "separace": {
+  "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+   "prumer_duplicitnich": 0.8282,
+   "prumer_negativnich": 0.8635,
+   "separace": -0.0353,
+   "duplicit_nad_medianem": 0.4272,
+   "pocet_duplicitnich": 323,
+   "pocet_negativnich": 20000
+  },
+  "intfloat/multilingual-e5-base": {
+   "prumer_duplicitnich": 0.9302,
+   "prumer_negativnich": 0.9284,
+   "separace": 0.0018,
+   "duplicit_nad_medianem": 0.3901,
+   "pocet_duplicitnich": 323,
+   "pocet_negativnich": 20000
+  },
+  "sentence-transformers/distiluse-base-multilingual-cased-v2": {
+   "prumer_duplicitnich": 0.8673,
+   "prumer_negativnich": 0.7479,
+   "separace": 0.1193,
+   "duplicit_nad_medianem": 0.9102,
+   "pocet_duplicitnich": 323,
+   "pocet_negativnich": 20000
+  },
+  "sentence-transformers/LaBSE": {
+   "prumer_duplicitnich": 0.9251,
+   "prumer_negativnich": 0.7959,
+   "separace": 0.1292,
+   "duplicit_nad_medianem": 0.9907,
+   "pocet_duplicitnich": 323,
+   "pocet_negativnich": 20000
+  }
+ },
+ "kalibrace": {
+  "zvolene_nastaveni": {
+   "metoda": "hybridni",
+   "prah_kandidatu": 0.55,
+   "prah_rozhodnuti": 0.8,
+   "pocet_sousedu": 32,
+   "vaha_semanticka": 0.7,
+   "vaha_lexikalni": 0.1,
+   "vaha_atributu": 0.2,
+   "uplatnit_atributy": true,
+   "uplatnit_druh_komponenty": true,
+   "omezit_na_tridu_iso": false,
+   "prisne_shlukovani": true
+  },
+  "f1_kalibrace": 0.7855,
+  "mrizka": [
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.6,
+    "presnost": 0.7203,
+    "uplnost": 0.85,
+    "f1": 0.7798,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1042
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.625,
+    "presnost": 0.7227,
+    "uplnost": 0.847,
+    "f1": 0.7799,
+    "predikovanych_dvojic": 1172,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.65,
+    "presnost": 0.7158,
+    "uplnost": 0.821,
+    "f1": 0.7648,
+    "predikovanych_dvojic": 1147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1009
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.675,
+    "presnost": 0.749,
+    "uplnost": 0.761,
+    "f1": 0.755,
+    "predikovanych_dvojic": 1016,
+    "skutecnych_dvojic": 1000,
+    "skupin": 910
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.7,
+    "presnost": 0.7441,
+    "uplnost": 0.721,
+    "f1": 0.7324,
+    "predikovanych_dvojic": 969,
+    "skutecnych_dvojic": 1000,
+    "skupin": 865
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.725,
+    "presnost": 0.7587,
+    "uplnost": 0.676,
+    "f1": 0.715,
+    "predikovanych_dvojic": 891,
+    "skutecnych_dvojic": 1000,
+    "skupin": 795
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.75,
+    "presnost": 0.8147,
+    "uplnost": 0.576,
+    "f1": 0.6749,
+    "predikovanych_dvojic": 707,
+    "skutecnych_dvojic": 1000,
+    "skupin": 655
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.775,
+    "presnost": 0.9973,
+    "uplnost": 0.373,
+    "f1": 0.5429,
+    "predikovanych_dvojic": 374,
+    "skutecnych_dvojic": 1000,
+    "skupin": 374
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.8,
+    "presnost": 0.9969,
+    "uplnost": 0.318,
+    "f1": 0.4822,
+    "predikovanych_dvojic": 319,
+    "skutecnych_dvojic": 1000,
+    "skupin": 319
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.825,
+    "presnost": 0.9966,
+    "uplnost": 0.289,
+    "f1": 0.4481,
+    "predikovanych_dvojic": 290,
+    "skutecnych_dvojic": 1000,
+    "skupin": 290
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.85,
+    "presnost": 1.0,
+    "uplnost": 0.15,
+    "f1": 0.2609,
+    "predikovanych_dvojic": 150,
+    "skutecnych_dvojic": 1000,
+    "skupin": 150
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.147,
+    "f1": 0.2563,
+    "predikovanych_dvojic": 147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 147
+   },
+   {
+    "vahy": [
+     0.1,
+     0.1,
+     0.8
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.108,
+    "f1": 0.1949,
+    "predikovanych_dvojic": 108,
+    "skutecnych_dvojic": 1000,
+    "skupin": 108
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.6,
+    "presnost": 0.7246,
+    "uplnost": 0.85,
+    "f1": 0.7823,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.625,
+    "presnost": 0.7227,
+    "uplnost": 0.842,
+    "f1": 0.7778,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1029
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.65,
+    "presnost": 0.7143,
+    "uplnost": 0.82,
+    "f1": 0.7635,
+    "predikovanych_dvojic": 1148,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1006
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.675,
+    "presnost": 0.7135,
+    "uplnost": 0.817,
+    "f1": 0.7618,
+    "predikovanych_dvojic": 1145,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1001
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.7,
+    "presnost": 0.7396,
+    "uplnost": 0.761,
+    "f1": 0.7501,
+    "predikovanych_dvojic": 1029,
+    "skutecnych_dvojic": 1000,
+    "skupin": 929
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.725,
+    "presnost": 0.7548,
+    "uplnost": 0.671,
+    "f1": 0.7104,
+    "predikovanych_dvojic": 889,
+    "skutecnych_dvojic": 1000,
+    "skupin": 793
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.75,
+    "presnost": 0.7434,
+    "uplnost": 0.617,
+    "f1": 0.6743,
+    "predikovanych_dvojic": 830,
+    "skutecnych_dvojic": 1000,
+    "skupin": 740
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.775,
+    "presnost": 0.8451,
+    "uplnost": 0.54,
+    "f1": 0.6589,
+    "predikovanych_dvojic": 639,
+    "skutecnych_dvojic": 1000,
+    "skupin": 619
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.8,
+    "presnost": 0.9968,
+    "uplnost": 0.308,
+    "f1": 0.4706,
+    "predikovanych_dvojic": 309,
+    "skutecnych_dvojic": 1000,
+    "skupin": 309
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.825,
+    "presnost": 0.9966,
+    "uplnost": 0.295,
+    "f1": 0.4552,
+    "predikovanych_dvojic": 296,
+    "skutecnych_dvojic": 1000,
+    "skupin": 296
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.85,
+    "presnost": 0.9962,
+    "uplnost": 0.261,
+    "f1": 0.4136,
+    "predikovanych_dvojic": 262,
+    "skutecnych_dvojic": 1000,
+    "skupin": 262
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.118,
+    "f1": 0.2111,
+    "predikovanych_dvojic": 118,
+    "skutecnych_dvojic": 1000,
+    "skupin": 118
+   },
+   {
+    "vahy": [
+     0.1,
+     0.2,
+     0.7
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.108,
+    "f1": 0.1949,
+    "predikovanych_dvojic": 108,
+    "skutecnych_dvojic": 1000,
+    "skupin": 108
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.6,
+    "presnost": 0.7192,
+    "uplnost": 0.84,
+    "f1": 0.7749,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.625,
+    "presnost": 0.7161,
+    "uplnost": 0.825,
+    "f1": 0.7667,
+    "predikovanych_dvojic": 1152,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1020
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.65,
+    "presnost": 0.7123,
+    "uplnost": 0.812,
+    "f1": 0.7589,
+    "predikovanych_dvojic": 1140,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1006
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.675,
+    "presnost": 0.7133,
+    "uplnost": 0.801,
+    "f1": 0.7546,
+    "predikovanych_dvojic": 1123,
+    "skutecnych_dvojic": 1000,
+    "skupin": 989
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.7,
+    "presnost": 0.7196,
+    "uplnost": 0.77,
+    "f1": 0.744,
+    "predikovanych_dvojic": 1070,
+    "skutecnych_dvojic": 1000,
+    "skupin": 950
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.725,
+    "presnost": 0.7226,
+    "uplnost": 0.745,
+    "f1": 0.7336,
+    "predikovanych_dvojic": 1031,
+    "skutecnych_dvojic": 1000,
+    "skupin": 907
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.75,
+    "presnost": 0.742,
+    "uplnost": 0.647,
+    "f1": 0.6912,
+    "predikovanych_dvojic": 872,
+    "skutecnych_dvojic": 1000,
+    "skupin": 780
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.775,
+    "presnost": 0.7185,
+    "uplnost": 0.554,
+    "f1": 0.6256,
+    "predikovanych_dvojic": 771,
+    "skutecnych_dvojic": 1000,
+    "skupin": 681
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.8,
+    "presnost": 0.8232,
+    "uplnost": 0.503,
+    "f1": 0.6245,
+    "predikovanych_dvojic": 611,
+    "skutecnych_dvojic": 1000,
+    "skupin": 585
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.825,
+    "presnost": 0.9932,
+    "uplnost": 0.292,
+    "f1": 0.4513,
+    "predikovanych_dvojic": 294,
+    "skutecnych_dvojic": 1000,
+    "skupin": 294
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.85,
+    "presnost": 0.9922,
+    "uplnost": 0.256,
+    "f1": 0.407,
+    "predikovanych_dvojic": 258,
+    "skutecnych_dvojic": 1000,
+    "skupin": 258
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.194,
+    "f1": 0.325,
+    "predikovanych_dvojic": 194,
+    "skutecnych_dvojic": 1000,
+    "skupin": 194
+   },
+   {
+    "vahy": [
+     0.1,
+     0.3,
+     0.6
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.1,
+    "f1": 0.1818,
+    "predikovanych_dvojic": 100,
+    "skutecnych_dvojic": 1000,
+    "skupin": 100
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.6,
+    "presnost": 0.721,
+    "uplnost": 0.84,
+    "f1": 0.776,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.625,
+    "presnost": 0.7163,
+    "uplnost": 0.823,
+    "f1": 0.7659,
+    "predikovanych_dvojic": 1149,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1015
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.65,
+    "presnost": 0.7148,
+    "uplnost": 0.807,
+    "f1": 0.7581,
+    "predikovanych_dvojic": 1129,
+    "skutecnych_dvojic": 1000,
+    "skupin": 997
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.675,
+    "presnost": 0.7201,
+    "uplnost": 0.777,
+    "f1": 0.7475,
+    "predikovanych_dvojic": 1079,
+    "skutecnych_dvojic": 1000,
+    "skupin": 963
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.7,
+    "presnost": 0.7243,
+    "uplnost": 0.762,
+    "f1": 0.7427,
+    "predikovanych_dvojic": 1052,
+    "skutecnych_dvojic": 1000,
+    "skupin": 942
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.725,
+    "presnost": 0.7161,
+    "uplnost": 0.739,
+    "f1": 0.7274,
+    "predikovanych_dvojic": 1032,
+    "skutecnych_dvojic": 1000,
+    "skupin": 908
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.75,
+    "presnost": 0.712,
+    "uplnost": 0.707,
+    "f1": 0.7095,
+    "predikovanych_dvojic": 993,
+    "skutecnych_dvojic": 1000,
+    "skupin": 873
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.775,
+    "presnost": 0.7125,
+    "uplnost": 0.622,
+    "f1": 0.6642,
+    "predikovanych_dvojic": 873,
+    "skutecnych_dvojic": 1000,
+    "skupin": 779
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.8,
+    "presnost": 0.7262,
+    "uplnost": 0.533,
+    "f1": 0.6148,
+    "predikovanych_dvojic": 734,
+    "skutecnych_dvojic": 1000,
+    "skupin": 654
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.825,
+    "presnost": 0.8059,
+    "uplnost": 0.465,
+    "f1": 0.5897,
+    "predikovanych_dvojic": 577,
+    "skutecnych_dvojic": 1000,
+    "skupin": 547
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.85,
+    "presnost": 0.9931,
+    "uplnost": 0.287,
+    "f1": 0.4453,
+    "predikovanych_dvojic": 289,
+    "skutecnych_dvojic": 1000,
+    "skupin": 289
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.875,
+    "presnost": 0.9915,
+    "uplnost": 0.232,
+    "f1": 0.376,
+    "predikovanych_dvojic": 234,
+    "skutecnych_dvojic": 1000,
+    "skupin": 234
+   },
+   {
+    "vahy": [
+     0.1,
+     0.4,
+     0.5
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.115,
+    "f1": 0.2063,
+    "predikovanych_dvojic": 115,
+    "skutecnych_dvojic": 1000,
+    "skupin": 115
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.6,
+    "presnost": 0.7181,
+    "uplnost": 0.838,
+    "f1": 0.7734,
+    "predikovanych_dvojic": 1167,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1029
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.625,
+    "presnost": 0.7135,
+    "uplnost": 0.817,
+    "f1": 0.7618,
+    "predikovanych_dvojic": 1145,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1005
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.65,
+    "presnost": 0.7147,
+    "uplnost": 0.799,
+    "f1": 0.7545,
+    "predikovanych_dvojic": 1118,
+    "skutecnych_dvojic": 1000,
+    "skupin": 988
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.675,
+    "presnost": 0.7215,
+    "uplnost": 0.767,
+    "f1": 0.7436,
+    "predikovanych_dvojic": 1063,
+    "skutecnych_dvojic": 1000,
+    "skupin": 951
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.7,
+    "presnost": 0.7184,
+    "uplnost": 0.74,
+    "f1": 0.7291,
+    "predikovanych_dvojic": 1030,
+    "skutecnych_dvojic": 1000,
+    "skupin": 914
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.725,
+    "presnost": 0.7126,
+    "uplnost": 0.729,
+    "f1": 0.7207,
+    "predikovanych_dvojic": 1023,
+    "skutecnych_dvojic": 1000,
+    "skupin": 899
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.75,
+    "presnost": 0.705,
+    "uplnost": 0.705,
+    "f1": 0.705,
+    "predikovanych_dvojic": 1000,
+    "skutecnych_dvojic": 1000,
+    "skupin": 874
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.775,
+    "presnost": 0.6937,
+    "uplnost": 0.65,
+    "f1": 0.6711,
+    "predikovanych_dvojic": 937,
+    "skutecnych_dvojic": 1000,
+    "skupin": 819
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.8,
+    "presnost": 0.6855,
+    "uplnost": 0.582,
+    "f1": 0.6295,
+    "predikovanych_dvojic": 849,
+    "skutecnych_dvojic": 1000,
+    "skupin": 741
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.825,
+    "presnost": 0.7201,
+    "uplnost": 0.535,
+    "f1": 0.6139,
+    "predikovanych_dvojic": 743,
+    "skutecnych_dvojic": 1000,
+    "skupin": 659
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.85,
+    "presnost": 0.8032,
+    "uplnost": 0.457,
+    "f1": 0.5825,
+    "predikovanych_dvojic": 569,
+    "skutecnych_dvojic": 1000,
+    "skupin": 539
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.875,
+    "presnost": 0.9758,
+    "uplnost": 0.363,
+    "f1": 0.5292,
+    "predikovanych_dvojic": 372,
+    "skutecnych_dvojic": 1000,
+    "skupin": 370
+   },
+   {
+    "vahy": [
+     0.1,
+     0.5,
+     0.4
+    ],
+    "prah": 0.9,
+    "presnost": 0.9907,
+    "uplnost": 0.213,
+    "f1": 0.3506,
+    "predikovanych_dvojic": 215,
+    "skutecnych_dvojic": 1000,
+    "skupin": 215
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7187,
+    "uplnost": 0.833,
+    "f1": 0.7717,
+    "predikovanych_dvojic": 1159,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1021
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7143,
+    "uplnost": 0.81,
+    "f1": 0.7591,
+    "predikovanych_dvojic": 1134,
+    "skutecnych_dvojic": 1000,
+    "skupin": 998
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.719,
+    "uplnost": 0.778,
+    "f1": 0.7474,
+    "predikovanych_dvojic": 1082,
+    "skutecnych_dvojic": 1000,
+    "skupin": 962
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.7188,
+    "uplnost": 0.749,
+    "f1": 0.7336,
+    "predikovanych_dvojic": 1042,
+    "skutecnych_dvojic": 1000,
+    "skupin": 932
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.7168,
+    "uplnost": 0.734,
+    "f1": 0.7253,
+    "predikovanych_dvojic": 1024,
+    "skutecnych_dvojic": 1000,
+    "skupin": 908
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7098,
+    "uplnost": 0.719,
+    "f1": 0.7144,
+    "predikovanych_dvojic": 1013,
+    "skutecnych_dvojic": 1000,
+    "skupin": 889
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7016,
+    "uplnost": 0.696,
+    "f1": 0.6988,
+    "predikovanych_dvojic": 992,
+    "skutecnych_dvojic": 1000,
+    "skupin": 866
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.6821,
+    "uplnost": 0.633,
+    "f1": 0.6566,
+    "predikovanych_dvojic": 928,
+    "skutecnych_dvojic": 1000,
+    "skupin": 802
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.6787,
+    "uplnost": 0.602,
+    "f1": 0.638,
+    "predikovanych_dvojic": 887,
+    "skutecnych_dvojic": 1000,
+    "skupin": 771
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.6729,
+    "uplnost": 0.576,
+    "f1": 0.6207,
+    "predikovanych_dvojic": 856,
+    "skutecnych_dvojic": 1000,
+    "skupin": 742
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7211,
+    "uplnost": 0.548,
+    "f1": 0.6227,
+    "predikovanych_dvojic": 760,
+    "skutecnych_dvojic": 1000,
+    "skupin": 670
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.8112,
+    "uplnost": 0.477,
+    "f1": 0.6008,
+    "predikovanych_dvojic": 588,
+    "skutecnych_dvojic": 1000,
+    "skupin": 558
+   },
+   {
+    "vahy": [
+     0.1,
+     0.6,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 0.9576,
+    "uplnost": 0.384,
+    "f1": 0.5482,
+    "predikovanych_dvojic": 401,
+    "skutecnych_dvojic": 1000,
+    "skupin": 401
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7185,
+    "uplnost": 0.822,
+    "f1": 0.7668,
+    "predikovanych_dvojic": 1144,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1010
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7159,
+    "uplnost": 0.799,
+    "f1": 0.7552,
+    "predikovanych_dvojic": 1116,
+    "skutecnych_dvojic": 1000,
+    "skupin": 988
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7158,
+    "uplnost": 0.758,
+    "f1": 0.7363,
+    "predikovanych_dvojic": 1059,
+    "skutecnych_dvojic": 1000,
+    "skupin": 941
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7168,
+    "uplnost": 0.744,
+    "f1": 0.7301,
+    "predikovanych_dvojic": 1038,
+    "skutecnych_dvojic": 1000,
+    "skupin": 924
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7153,
+    "uplnost": 0.726,
+    "f1": 0.7206,
+    "predikovanych_dvojic": 1015,
+    "skutecnych_dvojic": 1000,
+    "skupin": 899
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7053,
+    "uplnost": 0.706,
+    "f1": 0.7056,
+    "predikovanych_dvojic": 1001,
+    "skutecnych_dvojic": 1000,
+    "skupin": 875
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.6949,
+    "uplnost": 0.672,
+    "f1": 0.6833,
+    "predikovanych_dvojic": 967,
+    "skutecnych_dvojic": 1000,
+    "skupin": 841
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.6838,
+    "uplnost": 0.638,
+    "f1": 0.6601,
+    "predikovanych_dvojic": 933,
+    "skutecnych_dvojic": 1000,
+    "skupin": 807
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.677,
+    "uplnost": 0.61,
+    "f1": 0.6418,
+    "predikovanych_dvojic": 901,
+    "skutecnych_dvojic": 1000,
+    "skupin": 779
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.6769,
+    "uplnost": 0.595,
+    "f1": 0.6333,
+    "predikovanych_dvojic": 879,
+    "skutecnych_dvojic": 1000,
+    "skupin": 763
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.6774,
+    "uplnost": 0.567,
+    "f1": 0.6173,
+    "predikovanych_dvojic": 837,
+    "skutecnych_dvojic": 1000,
+    "skupin": 725
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.7124,
+    "uplnost": 0.54,
+    "f1": 0.6143,
+    "predikovanych_dvojic": 758,
+    "skutecnych_dvojic": 1000,
+    "skupin": 664
+   },
+   {
+    "vahy": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.8065,
+    "uplnost": 0.5,
+    "f1": 0.6173,
+    "predikovanych_dvojic": 620,
+    "skutecnych_dvojic": 1000,
+    "skupin": 588
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7183,
+    "uplnost": 0.816,
+    "f1": 0.764,
+    "predikovanych_dvojic": 1136,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1004
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7194,
+    "uplnost": 0.777,
+    "f1": 0.7471,
+    "predikovanych_dvojic": 1080,
+    "skutecnych_dvojic": 1000,
+    "skupin": 960
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7173,
+    "uplnost": 0.746,
+    "f1": 0.7314,
+    "predikovanych_dvojic": 1040,
+    "skutecnych_dvojic": 1000,
+    "skupin": 928
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7132,
+    "uplnost": 0.731,
+    "f1": 0.722,
+    "predikovanych_dvojic": 1025,
+    "skutecnych_dvojic": 1000,
+    "skupin": 909
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7097,
+    "uplnost": 0.714,
+    "f1": 0.7119,
+    "predikovanych_dvojic": 1006,
+    "skutecnych_dvojic": 1000,
+    "skupin": 886
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.6978,
+    "uplnost": 0.679,
+    "f1": 0.6883,
+    "predikovanych_dvojic": 973,
+    "skutecnych_dvojic": 1000,
+    "skupin": 847
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.6937,
+    "uplnost": 0.666,
+    "f1": 0.6796,
+    "predikovanych_dvojic": 960,
+    "skutecnych_dvojic": 1000,
+    "skupin": 834
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.6849,
+    "uplnost": 0.639,
+    "f1": 0.6611,
+    "predikovanych_dvojic": 933,
+    "skutecnych_dvojic": 1000,
+    "skupin": 807
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.6802,
+    "uplnost": 0.621,
+    "f1": 0.6492,
+    "predikovanych_dvojic": 913,
+    "skutecnych_dvojic": 1000,
+    "skupin": 789
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.6771,
+    "uplnost": 0.608,
+    "f1": 0.6407,
+    "predikovanych_dvojic": 898,
+    "skutecnych_dvojic": 1000,
+    "skupin": 776
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.6724,
+    "uplnost": 0.583,
+    "f1": 0.6245,
+    "predikovanych_dvojic": 867,
+    "skutecnych_dvojic": 1000,
+    "skupin": 751
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.6828,
+    "uplnost": 0.566,
+    "f1": 0.6189,
+    "predikovanych_dvojic": 829,
+    "skutecnych_dvojic": 1000,
+    "skupin": 721
+   },
+   {
+    "vahy": [
+     0.1,
+     0.8,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7239,
+    "uplnost": 0.54,
+    "f1": 0.6186,
+    "predikovanych_dvojic": 746,
+    "skutecnych_dvojic": 1000,
+    "skupin": 658
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.6,
+    "presnost": 0.7208,
+    "uplnost": 0.852,
+    "f1": 0.7809,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1042
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.625,
+    "presnost": 0.7181,
+    "uplnost": 0.851,
+    "f1": 0.7789,
+    "predikovanych_dvojic": 1185,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.65,
+    "presnost": 0.7209,
+    "uplnost": 0.847,
+    "f1": 0.7789,
+    "predikovanych_dvojic": 1175,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.675,
+    "presnost": 0.7149,
+    "uplnost": 0.82,
+    "f1": 0.7639,
+    "predikovanych_dvojic": 1147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1007
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.7,
+    "presnost": 0.7328,
+    "uplnost": 0.787,
+    "f1": 0.7589,
+    "predikovanych_dvojic": 1074,
+    "skutecnych_dvojic": 1000,
+    "skupin": 954
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.725,
+    "presnost": 0.7531,
+    "uplnost": 0.72,
+    "f1": 0.7362,
+    "predikovanych_dvojic": 956,
+    "skutecnych_dvojic": 1000,
+    "skupin": 854
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.75,
+    "presnost": 0.7596,
+    "uplnost": 0.67,
+    "f1": 0.712,
+    "predikovanych_dvojic": 882,
+    "skutecnych_dvojic": 1000,
+    "skupin": 792
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.775,
+    "presnost": 0.7949,
+    "uplnost": 0.562,
+    "f1": 0.6585,
+    "predikovanych_dvojic": 707,
+    "skutecnych_dvojic": 1000,
+    "skupin": 645
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.8,
+    "presnost": 0.9971,
+    "uplnost": 0.347,
+    "f1": 0.5148,
+    "predikovanych_dvojic": 348,
+    "skutecnych_dvojic": 1000,
+    "skupin": 348
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.825,
+    "presnost": 0.9967,
+    "uplnost": 0.304,
+    "f1": 0.4659,
+    "predikovanych_dvojic": 305,
+    "skutecnych_dvojic": 1000,
+    "skupin": 305
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.85,
+    "presnost": 1.0,
+    "uplnost": 0.251,
+    "f1": 0.4013,
+    "predikovanych_dvojic": 251,
+    "skutecnych_dvojic": 1000,
+    "skupin": 251
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.148,
+    "f1": 0.2578,
+    "predikovanych_dvojic": 148,
+    "skutecnych_dvojic": 1000,
+    "skupin": 148
+   },
+   {
+    "vahy": [
+     0.2,
+     0.1,
+     0.7
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.113,
+    "f1": 0.2031,
+    "predikovanych_dvojic": 113,
+    "skutecnych_dvojic": 1000,
+    "skupin": 113
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.6,
+    "presnost": 0.7219,
+    "uplnost": 0.849,
+    "f1": 0.7803,
+    "predikovanych_dvojic": 1176,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1042
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.625,
+    "presnost": 0.725,
+    "uplnost": 0.849,
+    "f1": 0.7821,
+    "predikovanych_dvojic": 1171,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1041
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.65,
+    "presnost": 0.7243,
+    "uplnost": 0.846,
+    "f1": 0.7804,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.675,
+    "presnost": 0.715,
+    "uplnost": 0.818,
+    "f1": 0.7631,
+    "predikovanych_dvojic": 1144,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1006
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.7,
+    "presnost": 0.7177,
+    "uplnost": 0.816,
+    "f1": 0.7637,
+    "predikovanych_dvojic": 1137,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1001
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.725,
+    "presnost": 0.7311,
+    "uplnost": 0.764,
+    "f1": 0.7472,
+    "predikovanych_dvojic": 1045,
+    "skutecnych_dvojic": 1000,
+    "skupin": 935
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.75,
+    "presnost": 0.764,
+    "uplnost": 0.709,
+    "f1": 0.7355,
+    "predikovanych_dvojic": 928,
+    "skutecnych_dvojic": 1000,
+    "skupin": 832
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.775,
+    "presnost": 0.741,
+    "uplnost": 0.598,
+    "f1": 0.6619,
+    "predikovanych_dvojic": 807,
+    "skutecnych_dvojic": 1000,
+    "skupin": 719
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.8,
+    "presnost": 0.7972,
+    "uplnost": 0.519,
+    "f1": 0.6287,
+    "predikovanych_dvojic": 651,
+    "skutecnych_dvojic": 1000,
+    "skupin": 599
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.825,
+    "presnost": 0.9967,
+    "uplnost": 0.3,
+    "f1": 0.4612,
+    "predikovanych_dvojic": 301,
+    "skutecnych_dvojic": 1000,
+    "skupin": 301
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.85,
+    "presnost": 0.9965,
+    "uplnost": 0.286,
+    "f1": 0.4444,
+    "predikovanych_dvojic": 287,
+    "skutecnych_dvojic": 1000,
+    "skupin": 287
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.194,
+    "f1": 0.325,
+    "predikovanych_dvojic": 194,
+    "skutecnych_dvojic": 1000,
+    "skupin": 194
+   },
+   {
+    "vahy": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.106,
+    "f1": 0.1917,
+    "predikovanych_dvojic": 106,
+    "skutecnych_dvojic": 1000,
+    "skupin": 106
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.6,
+    "presnost": 0.7193,
+    "uplnost": 0.843,
+    "f1": 0.7762,
+    "predikovanych_dvojic": 1172,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.625,
+    "presnost": 0.72,
+    "uplnost": 0.841,
+    "f1": 0.7758,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.65,
+    "presnost": 0.7193,
+    "uplnost": 0.838,
+    "f1": 0.7741,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.675,
+    "presnost": 0.7143,
+    "uplnost": 0.815,
+    "f1": 0.7613,
+    "predikovanych_dvojic": 1141,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1003
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.7,
+    "presnost": 0.7245,
+    "uplnost": 0.802,
+    "f1": 0.7613,
+    "predikovanych_dvojic": 1107,
+    "skutecnych_dvojic": 1000,
+    "skupin": 985
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.725,
+    "presnost": 0.7225,
+    "uplnost": 0.768,
+    "f1": 0.7445,
+    "predikovanych_dvojic": 1063,
+    "skutecnych_dvojic": 1000,
+    "skupin": 947
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.75,
+    "presnost": 0.7214,
+    "uplnost": 0.738,
+    "f1": 0.7296,
+    "predikovanych_dvojic": 1023,
+    "skutecnych_dvojic": 1000,
+    "skupin": 901
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.775,
+    "presnost": 0.7224,
+    "uplnost": 0.661,
+    "f1": 0.6903,
+    "predikovanych_dvojic": 915,
+    "skutecnych_dvojic": 1000,
+    "skupin": 815
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.8,
+    "presnost": 0.7216,
+    "uplnost": 0.552,
+    "f1": 0.6255,
+    "predikovanych_dvojic": 765,
+    "skutecnych_dvojic": 1000,
+    "skupin": 677
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.825,
+    "presnost": 0.7885,
+    "uplnost": 0.492,
+    "f1": 0.6059,
+    "predikovanych_dvojic": 624,
+    "skutecnych_dvojic": 1000,
+    "skupin": 576
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.85,
+    "presnost": 0.9932,
+    "uplnost": 0.29,
+    "f1": 0.4489,
+    "predikovanych_dvojic": 292,
+    "skutecnych_dvojic": 1000,
+    "skupin": 292
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.875,
+    "presnost": 0.9917,
+    "uplnost": 0.24,
+    "f1": 0.3865,
+    "predikovanych_dvojic": 242,
+    "skutecnych_dvojic": 1000,
+    "skupin": 242
+   },
+   {
+    "vahy": [
+     0.2,
+     0.3,
+     0.5
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.116,
+    "f1": 0.2079,
+    "predikovanych_dvojic": 116,
+    "skutecnych_dvojic": 1000,
+    "skupin": 116
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.6,
+    "presnost": 0.7173,
+    "uplnost": 0.84,
+    "f1": 0.7738,
+    "predikovanych_dvojic": 1171,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.625,
+    "presnost": 0.7165,
+    "uplnost": 0.834,
+    "f1": 0.7708,
+    "predikovanych_dvojic": 1164,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1032
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.65,
+    "presnost": 0.717,
+    "uplnost": 0.831,
+    "f1": 0.7698,
+    "predikovanych_dvojic": 1159,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1023
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.675,
+    "presnost": 0.7131,
+    "uplnost": 0.803,
+    "f1": 0.7554,
+    "predikovanych_dvojic": 1126,
+    "skutecnych_dvojic": 1000,
+    "skupin": 994
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.7,
+    "presnost": 0.7223,
+    "uplnost": 0.775,
+    "f1": 0.7477,
+    "predikovanych_dvojic": 1073,
+    "skutecnych_dvojic": 1000,
+    "skupin": 961
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.725,
+    "presnost": 0.7203,
+    "uplnost": 0.752,
+    "f1": 0.7358,
+    "predikovanych_dvojic": 1044,
+    "skutecnych_dvojic": 1000,
+    "skupin": 930
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.75,
+    "presnost": 0.7122,
+    "uplnost": 0.73,
+    "f1": 0.721,
+    "predikovanych_dvojic": 1025,
+    "skutecnych_dvojic": 1000,
+    "skupin": 899
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.775,
+    "presnost": 0.7108,
+    "uplnost": 0.698,
+    "f1": 0.7043,
+    "predikovanych_dvojic": 982,
+    "skutecnych_dvojic": 1000,
+    "skupin": 864
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.8,
+    "presnost": 0.7036,
+    "uplnost": 0.622,
+    "f1": 0.6603,
+    "predikovanych_dvojic": 884,
+    "skutecnych_dvojic": 1000,
+    "skupin": 784
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.825,
+    "presnost": 0.731,
+    "uplnost": 0.53,
+    "f1": 0.6145,
+    "predikovanych_dvojic": 725,
+    "skutecnych_dvojic": 1000,
+    "skupin": 641
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.85,
+    "presnost": 0.8187,
+    "uplnost": 0.456,
+    "f1": 0.5857,
+    "predikovanych_dvojic": 557,
+    "skutecnych_dvojic": 1000,
+    "skupin": 537
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.875,
+    "presnost": 0.9943,
+    "uplnost": 0.346,
+    "f1": 0.5134,
+    "predikovanych_dvojic": 348,
+    "skutecnych_dvojic": 1000,
+    "skupin": 348
+   },
+   {
+    "vahy": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "prah": 0.9,
+    "presnost": 0.9907,
+    "uplnost": 0.213,
+    "f1": 0.3506,
+    "predikovanych_dvojic": 215,
+    "skutecnych_dvojic": 1000,
+    "skupin": 215
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7178,
+    "uplnost": 0.837,
+    "f1": 0.7729,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1034
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7174,
+    "uplnost": 0.835,
+    "f1": 0.7717,
+    "predikovanych_dvojic": 1164,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.7163,
+    "uplnost": 0.818,
+    "f1": 0.7638,
+    "predikovanych_dvojic": 1142,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1008
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.724,
+    "uplnost": 0.795,
+    "f1": 0.7579,
+    "predikovanych_dvojic": 1098,
+    "skutecnych_dvojic": 1000,
+    "skupin": 980
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.722,
+    "uplnost": 0.761,
+    "f1": 0.741,
+    "predikovanych_dvojic": 1054,
+    "skutecnych_dvojic": 1000,
+    "skupin": 946
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7173,
+    "uplnost": 0.736,
+    "f1": 0.7266,
+    "predikovanych_dvojic": 1026,
+    "skutecnych_dvojic": 1000,
+    "skupin": 910
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7106,
+    "uplnost": 0.722,
+    "f1": 0.7163,
+    "predikovanych_dvojic": 1016,
+    "skutecnych_dvojic": 1000,
+    "skupin": 892
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.7051,
+    "uplnost": 0.698,
+    "f1": 0.7015,
+    "predikovanych_dvojic": 990,
+    "skutecnych_dvojic": 1000,
+    "skupin": 868
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.685,
+    "uplnost": 0.622,
+    "f1": 0.652,
+    "predikovanych_dvojic": 908,
+    "skutecnych_dvojic": 1000,
+    "skupin": 792
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.6756,
+    "uplnost": 0.579,
+    "f1": 0.6236,
+    "predikovanych_dvojic": 857,
+    "skutecnych_dvojic": 1000,
+    "skupin": 743
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7219,
+    "uplnost": 0.545,
+    "f1": 0.6211,
+    "predikovanych_dvojic": 755,
+    "skutecnych_dvojic": 1000,
+    "skupin": 663
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.8138,
+    "uplnost": 0.472,
+    "f1": 0.5975,
+    "predikovanych_dvojic": 580,
+    "skutecnych_dvojic": 1000,
+    "skupin": 556
+   },
+   {
+    "vahy": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 0.9756,
+    "uplnost": 0.36,
+    "f1": 0.5259,
+    "predikovanych_dvojic": 369,
+    "skutecnych_dvojic": 1000,
+    "skupin": 367
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7176,
+    "uplnost": 0.836,
+    "f1": 0.7723,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1031
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7201,
+    "uplnost": 0.831,
+    "f1": 0.7716,
+    "predikovanych_dvojic": 1154,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1022
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7147,
+    "uplnost": 0.804,
+    "f1": 0.7567,
+    "predikovanych_dvojic": 1125,
+    "skutecnych_dvojic": 1000,
+    "skupin": 995
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7187,
+    "uplnost": 0.769,
+    "f1": 0.743,
+    "predikovanych_dvojic": 1070,
+    "skutecnych_dvojic": 1000,
+    "skupin": 954
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7168,
+    "uplnost": 0.744,
+    "f1": 0.7301,
+    "predikovanych_dvojic": 1038,
+    "skutecnych_dvojic": 1000,
+    "skupin": 926
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7161,
+    "uplnost": 0.729,
+    "f1": 0.7225,
+    "predikovanych_dvojic": 1018,
+    "skutecnych_dvojic": 1000,
+    "skupin": 902
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.7076,
+    "uplnost": 0.709,
+    "f1": 0.7083,
+    "predikovanych_dvojic": 1002,
+    "skutecnych_dvojic": 1000,
+    "skupin": 878
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.6949,
+    "uplnost": 0.672,
+    "f1": 0.6833,
+    "predikovanych_dvojic": 967,
+    "skutecnych_dvojic": 1000,
+    "skupin": 841
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.6816,
+    "uplnost": 0.625,
+    "f1": 0.6521,
+    "predikovanych_dvojic": 917,
+    "skutecnych_dvojic": 1000,
+    "skupin": 795
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.6776,
+    "uplnost": 0.599,
+    "f1": 0.6359,
+    "predikovanych_dvojic": 884,
+    "skutecnych_dvojic": 1000,
+    "skupin": 770
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.6756,
+    "uplnost": 0.579,
+    "f1": 0.6236,
+    "predikovanych_dvojic": 857,
+    "skutecnych_dvojic": 1000,
+    "skupin": 743
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.7116,
+    "uplnost": 0.538,
+    "f1": 0.6128,
+    "predikovanych_dvojic": 756,
+    "skutecnych_dvojic": 1000,
+    "skupin": 664
+   },
+   {
+    "vahy": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.8113,
+    "uplnost": 0.49,
+    "f1": 0.611,
+    "predikovanych_dvojic": 604,
+    "skutecnych_dvojic": 1000,
+    "skupin": 578
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7185,
+    "uplnost": 0.832,
+    "f1": 0.7711,
+    "predikovanych_dvojic": 1158,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1022
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7203,
+    "uplnost": 0.824,
+    "f1": 0.7687,
+    "predikovanych_dvojic": 1144,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1014
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.724,
+    "uplnost": 0.795,
+    "f1": 0.7579,
+    "predikovanych_dvojic": 1098,
+    "skutecnych_dvojic": 1000,
+    "skupin": 978
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7181,
+    "uplnost": 0.749,
+    "f1": 0.7332,
+    "predikovanych_dvojic": 1043,
+    "skutecnych_dvojic": 1000,
+    "skupin": 933
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7132,
+    "uplnost": 0.731,
+    "f1": 0.722,
+    "predikovanych_dvojic": 1025,
+    "skutecnych_dvojic": 1000,
+    "skupin": 911
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.7149,
+    "uplnost": 0.722,
+    "f1": 0.7184,
+    "predikovanych_dvojic": 1010,
+    "skutecnych_dvojic": 1000,
+    "skupin": 894
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.6975,
+    "uplnost": 0.678,
+    "f1": 0.6876,
+    "predikovanych_dvojic": 972,
+    "skutecnych_dvojic": 1000,
+    "skupin": 846
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.6934,
+    "uplnost": 0.665,
+    "f1": 0.6789,
+    "predikovanych_dvojic": 959,
+    "skutecnych_dvojic": 1000,
+    "skupin": 833
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.6845,
+    "uplnost": 0.638,
+    "f1": 0.6605,
+    "predikovanych_dvojic": 932,
+    "skutecnych_dvojic": 1000,
+    "skupin": 806
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.6788,
+    "uplnost": 0.613,
+    "f1": 0.6442,
+    "predikovanych_dvojic": 903,
+    "skutecnych_dvojic": 1000,
+    "skupin": 783
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.6747,
+    "uplnost": 0.589,
+    "f1": 0.6289,
+    "predikovanych_dvojic": 873,
+    "skutecnych_dvojic": 1000,
+    "skupin": 757
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.6798,
+    "uplnost": 0.569,
+    "f1": 0.6195,
+    "predikovanych_dvojic": 837,
+    "skutecnych_dvojic": 1000,
+    "skupin": 727
+   },
+   {
+    "vahy": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.709,
+    "uplnost": 0.541,
+    "f1": 0.6137,
+    "predikovanych_dvojic": 763,
+    "skutecnych_dvojic": 1000,
+    "skupin": 669
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.6,
+    "presnost": 0.718,
+    "uplnost": 0.848,
+    "f1": 0.7776,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1041
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.625,
+    "presnost": 0.7174,
+    "uplnost": 0.848,
+    "f1": 0.7773,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.65,
+    "presnost": 0.7163,
+    "uplnost": 0.851,
+    "f1": 0.7779,
+    "predikovanych_dvojic": 1188,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.675,
+    "presnost": 0.7221,
+    "uplnost": 0.847,
+    "f1": 0.7796,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.7,
+    "presnost": 0.7147,
+    "uplnost": 0.819,
+    "f1": 0.7633,
+    "predikovanych_dvojic": 1146,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1002
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.725,
+    "presnost": 0.7285,
+    "uplnost": 0.797,
+    "f1": 0.7612,
+    "predikovanych_dvojic": 1094,
+    "skutecnych_dvojic": 1000,
+    "skupin": 972
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.75,
+    "presnost": 0.7688,
+    "uplnost": 0.755,
+    "f1": 0.7619,
+    "predikovanych_dvojic": 982,
+    "skutecnych_dvojic": 1000,
+    "skupin": 888
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.775,
+    "presnost": 0.7629,
+    "uplnost": 0.663,
+    "f1": 0.7095,
+    "predikovanych_dvojic": 869,
+    "skutecnych_dvojic": 1000,
+    "skupin": 787
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.8,
+    "presnost": 0.7989,
+    "uplnost": 0.56,
+    "f1": 0.6584,
+    "predikovanych_dvojic": 701,
+    "skutecnych_dvojic": 1000,
+    "skupin": 641
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.825,
+    "presnost": 0.9969,
+    "uplnost": 0.324,
+    "f1": 0.4891,
+    "predikovanych_dvojic": 325,
+    "skutecnych_dvojic": 1000,
+    "skupin": 325
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.85,
+    "presnost": 0.9966,
+    "uplnost": 0.29,
+    "f1": 0.4493,
+    "predikovanych_dvojic": 291,
+    "skutecnych_dvojic": 1000,
+    "skupin": 291
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.22,
+    "f1": 0.3607,
+    "predikovanych_dvojic": 220,
+    "skutecnych_dvojic": 1000,
+    "skupin": 220
+   },
+   {
+    "vahy": [
+     0.3,
+     0.1,
+     0.6
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.113,
+    "f1": 0.2031,
+    "predikovanych_dvojic": 113,
+    "skutecnych_dvojic": 1000,
+    "skupin": 113
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.6,
+    "presnost": 0.7206,
+    "uplnost": 0.851,
+    "f1": 0.7804,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.625,
+    "presnost": 0.7197,
+    "uplnost": 0.85,
+    "f1": 0.7795,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.65,
+    "presnost": 0.7224,
+    "uplnost": 0.851,
+    "f1": 0.7815,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.675,
+    "presnost": 0.7243,
+    "uplnost": 0.846,
+    "f1": 0.7804,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1032
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.7,
+    "presnost": 0.7167,
+    "uplnost": 0.822,
+    "f1": 0.7657,
+    "predikovanych_dvojic": 1147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1003
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.725,
+    "presnost": 0.7286,
+    "uplnost": 0.819,
+    "f1": 0.7712,
+    "predikovanych_dvojic": 1124,
+    "skutecnych_dvojic": 1000,
+    "skupin": 994
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.75,
+    "presnost": 0.7269,
+    "uplnost": 0.764,
+    "f1": 0.745,
+    "predikovanych_dvojic": 1051,
+    "skutecnych_dvojic": 1000,
+    "skupin": 927
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.775,
+    "presnost": 0.7552,
+    "uplnost": 0.722,
+    "f1": 0.7382,
+    "predikovanych_dvojic": 956,
+    "skutecnych_dvojic": 1000,
+    "skupin": 862
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.8,
+    "presnost": 0.7377,
+    "uplnost": 0.585,
+    "f1": 0.6525,
+    "predikovanych_dvojic": 793,
+    "skutecnych_dvojic": 1000,
+    "skupin": 707
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.825,
+    "presnost": 0.7823,
+    "uplnost": 0.503,
+    "f1": 0.6123,
+    "predikovanych_dvojic": 643,
+    "skutecnych_dvojic": 1000,
+    "skupin": 585
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.85,
+    "presnost": 0.9969,
+    "uplnost": 0.325,
+    "f1": 0.4902,
+    "predikovanych_dvojic": 326,
+    "skutecnych_dvojic": 1000,
+    "skupin": 326
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.243,
+    "f1": 0.391,
+    "predikovanych_dvojic": 243,
+    "skutecnych_dvojic": 1000,
+    "skupin": 243
+   },
+   {
+    "vahy": [
+     0.3,
+     0.2,
+     0.5
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.123,
+    "f1": 0.2191,
+    "predikovanych_dvojic": 123,
+    "skutecnych_dvojic": 1000,
+    "skupin": 123
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.6,
+    "presnost": 0.7176,
+    "uplnost": 0.841,
+    "f1": 0.7744,
+    "predikovanych_dvojic": 1172,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1042
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.625,
+    "presnost": 0.7194,
+    "uplnost": 0.841,
+    "f1": 0.7755,
+    "predikovanych_dvojic": 1169,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1041
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.65,
+    "presnost": 0.7202,
+    "uplnost": 0.839,
+    "f1": 0.7751,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.675,
+    "presnost": 0.7202,
+    "uplnost": 0.839,
+    "f1": 0.7751,
+    "predikovanych_dvojic": 1165,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1031
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.7,
+    "presnost": 0.7173,
+    "uplnost": 0.812,
+    "f1": 0.7617,
+    "predikovanych_dvojic": 1132,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1004
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.725,
+    "presnost": 0.7262,
+    "uplnost": 0.801,
+    "f1": 0.7618,
+    "predikovanych_dvojic": 1103,
+    "skutecnych_dvojic": 1000,
+    "skupin": 985
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.75,
+    "presnost": 0.7221,
+    "uplnost": 0.764,
+    "f1": 0.7425,
+    "predikovanych_dvojic": 1058,
+    "skutecnych_dvojic": 1000,
+    "skupin": 940
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.775,
+    "presnost": 0.7192,
+    "uplnost": 0.73,
+    "f1": 0.7246,
+    "predikovanych_dvojic": 1015,
+    "skutecnych_dvojic": 1000,
+    "skupin": 891
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.8,
+    "presnost": 0.7176,
+    "uplnost": 0.653,
+    "f1": 0.6838,
+    "predikovanych_dvojic": 910,
+    "skutecnych_dvojic": 1000,
+    "skupin": 812
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.825,
+    "presnost": 0.74,
+    "uplnost": 0.572,
+    "f1": 0.6452,
+    "predikovanych_dvojic": 773,
+    "skutecnych_dvojic": 1000,
+    "skupin": 691
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.85,
+    "presnost": 0.7755,
+    "uplnost": 0.463,
+    "f1": 0.5798,
+    "predikovanych_dvojic": 597,
+    "skutecnych_dvojic": 1000,
+    "skupin": 545
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.875,
+    "presnost": 0.9939,
+    "uplnost": 0.325,
+    "f1": 0.4898,
+    "predikovanych_dvojic": 327,
+    "skutecnych_dvojic": 1000,
+    "skupin": 327
+   },
+   {
+    "vahy": [
+     0.3,
+     0.3,
+     0.4
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.21,
+    "f1": 0.3471,
+    "predikovanych_dvojic": 210,
+    "skutecnych_dvojic": 1000,
+    "skupin": 210
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7164,
+    "uplnost": 0.841,
+    "f1": 0.7737,
+    "predikovanych_dvojic": 1174,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7182,
+    "uplnost": 0.841,
+    "f1": 0.7748,
+    "predikovanych_dvojic": 1171,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.7169,
+    "uplnost": 0.838,
+    "f1": 0.7727,
+    "predikovanych_dvojic": 1169,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1031
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.7206,
+    "uplnost": 0.838,
+    "f1": 0.7748,
+    "predikovanych_dvojic": 1163,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.7224,
+    "uplnost": 0.804,
+    "f1": 0.761,
+    "predikovanych_dvojic": 1113,
+    "skutecnych_dvojic": 1000,
+    "skupin": 989
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7227,
+    "uplnost": 0.769,
+    "f1": 0.7452,
+    "predikovanych_dvojic": 1064,
+    "skutecnych_dvojic": 1000,
+    "skupin": 954
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7191,
+    "uplnost": 0.74,
+    "f1": 0.7294,
+    "predikovanych_dvojic": 1029,
+    "skutecnych_dvojic": 1000,
+    "skupin": 913
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.7116,
+    "uplnost": 0.723,
+    "f1": 0.7173,
+    "predikovanych_dvojic": 1016,
+    "skutecnych_dvojic": 1000,
+    "skupin": 892
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.7087,
+    "uplnost": 0.691,
+    "f1": 0.6997,
+    "predikovanych_dvojic": 975,
+    "skutecnych_dvojic": 1000,
+    "skupin": 857
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.6871,
+    "uplnost": 0.593,
+    "f1": 0.6366,
+    "predikovanych_dvojic": 863,
+    "skutecnych_dvojic": 1000,
+    "skupin": 755
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7236,
+    "uplnost": 0.534,
+    "f1": 0.6145,
+    "predikovanych_dvojic": 738,
+    "skutecnych_dvojic": 1000,
+    "skupin": 654
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.7787,
+    "uplnost": 0.475,
+    "f1": 0.5901,
+    "predikovanych_dvojic": 610,
+    "skutecnych_dvojic": 1000,
+    "skupin": 558
+   },
+   {
+    "vahy": [
+     0.3,
+     0.4,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 0.9802,
+    "uplnost": 0.347,
+    "f1": 0.5126,
+    "predikovanych_dvojic": 354,
+    "skutecnych_dvojic": 1000,
+    "skupin": 352
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7184,
+    "uplnost": 0.842,
+    "f1": 0.7753,
+    "predikovanych_dvojic": 1172,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7187,
+    "uplnost": 0.838,
+    "f1": 0.7738,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1034
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7189,
+    "uplnost": 0.839,
+    "f1": 0.7743,
+    "predikovanych_dvojic": 1167,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7198,
+    "uplnost": 0.827,
+    "f1": 0.7697,
+    "predikovanych_dvojic": 1149,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1017
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7235,
+    "uplnost": 0.793,
+    "f1": 0.7567,
+    "predikovanych_dvojic": 1096,
+    "skutecnych_dvojic": 1000,
+    "skupin": 978
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7192,
+    "uplnost": 0.748,
+    "f1": 0.7333,
+    "predikovanych_dvojic": 1040,
+    "skutecnych_dvojic": 1000,
+    "skupin": 930
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.7175,
+    "uplnost": 0.734,
+    "f1": 0.7257,
+    "predikovanych_dvojic": 1023,
+    "skutecnych_dvojic": 1000,
+    "skupin": 907
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.7067,
+    "uplnost": 0.706,
+    "f1": 0.7064,
+    "predikovanych_dvojic": 999,
+    "skutecnych_dvojic": 1000,
+    "skupin": 875
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.6968,
+    "uplnost": 0.671,
+    "f1": 0.6836,
+    "predikovanych_dvojic": 963,
+    "skutecnych_dvojic": 1000,
+    "skupin": 841
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.6826,
+    "uplnost": 0.615,
+    "f1": 0.647,
+    "predikovanych_dvojic": 901,
+    "skutecnych_dvojic": 1000,
+    "skupin": 785
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.6783,
+    "uplnost": 0.584,
+    "f1": 0.6276,
+    "predikovanych_dvojic": 861,
+    "skutecnych_dvojic": 1000,
+    "skupin": 749
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.7128,
+    "uplnost": 0.536,
+    "f1": 0.6119,
+    "predikovanych_dvojic": 752,
+    "skutecnych_dvojic": 1000,
+    "skupin": 664
+   },
+   {
+    "vahy": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.7875,
+    "uplnost": 0.478,
+    "f1": 0.5949,
+    "predikovanych_dvojic": 607,
+    "skutecnych_dvojic": 1000,
+    "skupin": 565
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7194,
+    "uplnost": 0.841,
+    "f1": 0.7755,
+    "predikovanych_dvojic": 1169,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7178,
+    "uplnost": 0.837,
+    "f1": 0.7729,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7197,
+    "uplnost": 0.832,
+    "f1": 0.7718,
+    "predikovanych_dvojic": 1156,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1020
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7261,
+    "uplnost": 0.814,
+    "f1": 0.7676,
+    "predikovanych_dvojic": 1121,
+    "skutecnych_dvojic": 1000,
+    "skupin": 999
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7189,
+    "uplnost": 0.757,
+    "f1": 0.7375,
+    "predikovanych_dvojic": 1053,
+    "skutecnych_dvojic": 1000,
+    "skupin": 941
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.718,
+    "uplnost": 0.736,
+    "f1": 0.7269,
+    "predikovanych_dvojic": 1025,
+    "skutecnych_dvojic": 1000,
+    "skupin": 917
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7133,
+    "uplnost": 0.719,
+    "f1": 0.7161,
+    "predikovanych_dvojic": 1008,
+    "skutecnych_dvojic": 1000,
+    "skupin": 890
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.696,
+    "uplnost": 0.673,
+    "f1": 0.6843,
+    "predikovanych_dvojic": 967,
+    "skutecnych_dvojic": 1000,
+    "skupin": 841
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.6949,
+    "uplnost": 0.665,
+    "f1": 0.6796,
+    "predikovanych_dvojic": 957,
+    "skutecnych_dvojic": 1000,
+    "skupin": 833
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.682,
+    "uplnost": 0.624,
+    "f1": 0.6517,
+    "predikovanych_dvojic": 915,
+    "skutecnych_dvojic": 1000,
+    "skupin": 793
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.6772,
+    "uplnost": 0.598,
+    "f1": 0.6352,
+    "predikovanych_dvojic": 883,
+    "skutecnych_dvojic": 1000,
+    "skupin": 767
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.6784,
+    "uplnost": 0.576,
+    "f1": 0.623,
+    "predikovanych_dvojic": 849,
+    "skutecnych_dvojic": 1000,
+    "skupin": 739
+   },
+   {
+    "vahy": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7098,
+    "uplnost": 0.538,
+    "f1": 0.6121,
+    "predikovanych_dvojic": 758,
+    "skutecnych_dvojic": 1000,
+    "skupin": 668
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.6,
+    "presnost": 0.718,
+    "uplnost": 0.848,
+    "f1": 0.7776,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1041
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.625,
+    "presnost": 0.718,
+    "uplnost": 0.848,
+    "f1": 0.7776,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1041
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.65,
+    "presnost": 0.7183,
+    "uplnost": 0.849,
+    "f1": 0.7782,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.675,
+    "presnost": 0.7161,
+    "uplnost": 0.85,
+    "f1": 0.7773,
+    "predikovanych_dvojic": 1187,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.7,
+    "presnost": 0.7221,
+    "uplnost": 0.847,
+    "f1": 0.7796,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.725,
+    "presnost": 0.7154,
+    "uplnost": 0.822,
+    "f1": 0.765,
+    "predikovanych_dvojic": 1149,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1005
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.75,
+    "presnost": 0.7358,
+    "uplnost": 0.805,
+    "f1": 0.7689,
+    "predikovanych_dvojic": 1094,
+    "skutecnych_dvojic": 1000,
+    "skupin": 972
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.775,
+    "presnost": 0.7573,
+    "uplnost": 0.755,
+    "f1": 0.7561,
+    "predikovanych_dvojic": 997,
+    "skutecnych_dvojic": 1000,
+    "skupin": 901
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.8,
+    "presnost": 0.7694,
+    "uplnost": 0.664,
+    "f1": 0.7128,
+    "predikovanych_dvojic": 863,
+    "skutecnych_dvojic": 1000,
+    "skupin": 785
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.825,
+    "presnost": 0.7958,
+    "uplnost": 0.53,
+    "f1": 0.6363,
+    "predikovanych_dvojic": 666,
+    "skutecnych_dvojic": 1000,
+    "skupin": 610
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.85,
+    "presnost": 0.997,
+    "uplnost": 0.336,
+    "f1": 0.5026,
+    "predikovanych_dvojic": 337,
+    "skutecnych_dvojic": 1000,
+    "skupin": 337
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.875,
+    "presnost": 1.0,
+    "uplnost": 0.268,
+    "f1": 0.4227,
+    "predikovanych_dvojic": 268,
+    "skutecnych_dvojic": 1000,
+    "skupin": 268
+   },
+   {
+    "vahy": [
+     0.4,
+     0.1,
+     0.5
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.131,
+    "f1": 0.2317,
+    "predikovanych_dvojic": 131,
+    "skutecnych_dvojic": 1000,
+    "skupin": 131
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.6,
+    "presnost": 0.7169,
+    "uplnost": 0.846,
+    "f1": 0.7761,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.625,
+    "presnost": 0.7169,
+    "uplnost": 0.846,
+    "f1": 0.7761,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.65,
+    "presnost": 0.7157,
+    "uplnost": 0.846,
+    "f1": 0.7754,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.675,
+    "presnost": 0.7188,
+    "uplnost": 0.846,
+    "f1": 0.7772,
+    "predikovanych_dvojic": 1177,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.7,
+    "presnost": 0.7214,
+    "uplnost": 0.844,
+    "f1": 0.7779,
+    "predikovanych_dvojic": 1170,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1032
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.725,
+    "presnost": 0.715,
+    "uplnost": 0.818,
+    "f1": 0.7631,
+    "predikovanych_dvojic": 1144,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1006
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.75,
+    "presnost": 0.7283,
+    "uplnost": 0.815,
+    "f1": 0.7692,
+    "predikovanych_dvojic": 1119,
+    "skutecnych_dvojic": 1000,
+    "skupin": 993
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.775,
+    "presnost": 0.7259,
+    "uplnost": 0.76,
+    "f1": 0.7426,
+    "predikovanych_dvojic": 1047,
+    "skutecnych_dvojic": 1000,
+    "skupin": 927
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.8,
+    "presnost": 0.7413,
+    "uplnost": 0.705,
+    "f1": 0.7227,
+    "predikovanych_dvojic": 951,
+    "skutecnych_dvojic": 1000,
+    "skupin": 857
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.825,
+    "presnost": 0.7531,
+    "uplnost": 0.598,
+    "f1": 0.6667,
+    "predikovanych_dvojic": 794,
+    "skutecnych_dvojic": 1000,
+    "skupin": 712
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.85,
+    "presnost": 0.7704,
+    "uplnost": 0.49,
+    "f1": 0.599,
+    "predikovanych_dvojic": 636,
+    "skutecnych_dvojic": 1000,
+    "skupin": 574
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.875,
+    "presnost": 0.997,
+    "uplnost": 0.327,
+    "f1": 0.4925,
+    "predikovanych_dvojic": 328,
+    "skutecnych_dvojic": 1000,
+    "skupin": 328
+   },
+   {
+    "vahy": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.208,
+    "f1": 0.3444,
+    "predikovanych_dvojic": 208,
+    "skutecnych_dvojic": 1000,
+    "skupin": 208
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7173,
+    "uplnost": 0.845,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7165,
+    "uplnost": 0.844,
+    "f1": 0.775,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.7187,
+    "uplnost": 0.843,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.7215,
+    "uplnost": 0.842,
+    "f1": 0.7771,
+    "predikovanych_dvojic": 1167,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.7213,
+    "uplnost": 0.841,
+    "f1": 0.7765,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7251,
+    "uplnost": 0.815,
+    "f1": 0.7674,
+    "predikovanych_dvojic": 1124,
+    "skutecnych_dvojic": 1000,
+    "skupin": 996
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7315,
+    "uplnost": 0.801,
+    "f1": 0.7647,
+    "predikovanych_dvojic": 1095,
+    "skutecnych_dvojic": 1000,
+    "skupin": 981
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.7234,
+    "uplnost": 0.748,
+    "f1": 0.7355,
+    "predikovanych_dvojic": 1034,
+    "skutecnych_dvojic": 1000,
+    "skupin": 918
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.7186,
+    "uplnost": 0.715,
+    "f1": 0.7168,
+    "predikovanych_dvojic": 995,
+    "skutecnych_dvojic": 1000,
+    "skupin": 879
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.7225,
+    "uplnost": 0.669,
+    "f1": 0.6947,
+    "predikovanych_dvojic": 926,
+    "skutecnych_dvojic": 1000,
+    "skupin": 832
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7262,
+    "uplnost": 0.541,
+    "f1": 0.6201,
+    "predikovanych_dvojic": 745,
+    "skutecnych_dvojic": 1000,
+    "skupin": 663
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.767,
+    "uplnost": 0.474,
+    "f1": 0.5859,
+    "predikovanych_dvojic": 618,
+    "skutecnych_dvojic": 1000,
+    "skupin": 560
+   },
+   {
+    "vahy": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 0.9941,
+    "uplnost": 0.338,
+    "f1": 0.5045,
+    "predikovanych_dvojic": 340,
+    "skutecnych_dvojic": 1000,
+    "skupin": 340
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7151,
+    "uplnost": 0.841,
+    "f1": 0.773,
+    "predikovanych_dvojic": 1176,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1040
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7161,
+    "uplnost": 0.84,
+    "f1": 0.7731,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7181,
+    "uplnost": 0.838,
+    "f1": 0.7734,
+    "predikovanych_dvojic": 1167,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7171,
+    "uplnost": 0.839,
+    "f1": 0.7733,
+    "predikovanych_dvojic": 1170,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7221,
+    "uplnost": 0.834,
+    "f1": 0.774,
+    "predikovanych_dvojic": 1155,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7256,
+    "uplnost": 0.804,
+    "f1": 0.7628,
+    "predikovanych_dvojic": 1108,
+    "skutecnych_dvojic": 1000,
+    "skupin": 988
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.7195,
+    "uplnost": 0.754,
+    "f1": 0.7363,
+    "predikovanych_dvojic": 1048,
+    "skutecnych_dvojic": 1000,
+    "skupin": 938
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.716,
+    "uplnost": 0.731,
+    "f1": 0.7234,
+    "predikovanych_dvojic": 1021,
+    "skutecnych_dvojic": 1000,
+    "skupin": 905
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.707,
+    "uplnost": 0.707,
+    "f1": 0.707,
+    "predikovanych_dvojic": 1000,
+    "skutecnych_dvojic": 1000,
+    "skupin": 876
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.6986,
+    "uplnost": 0.663,
+    "f1": 0.6803,
+    "predikovanych_dvojic": 949,
+    "skutecnych_dvojic": 1000,
+    "skupin": 829
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.6845,
+    "uplnost": 0.59,
+    "f1": 0.6337,
+    "predikovanych_dvojic": 862,
+    "skutecnych_dvojic": 1000,
+    "skupin": 754
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.717,
+    "uplnost": 0.537,
+    "f1": 0.6141,
+    "predikovanych_dvojic": 749,
+    "skutecnych_dvojic": 1000,
+    "skupin": 661
+   },
+   {
+    "vahy": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.7781,
+    "uplnost": 0.477,
+    "f1": 0.5914,
+    "predikovanych_dvojic": 613,
+    "skutecnych_dvojic": 1000,
+    "skupin": 561
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7171,
+    "uplnost": 0.844,
+    "f1": 0.7754,
+    "predikovanych_dvojic": 1177,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1039
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7188,
+    "uplnost": 0.841,
+    "f1": 0.7751,
+    "predikovanych_dvojic": 1170,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7203,
+    "uplnost": 0.842,
+    "f1": 0.7764,
+    "predikovanych_dvojic": 1169,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7196,
+    "uplnost": 0.839,
+    "f1": 0.7747,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1026
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7276,
+    "uplnost": 0.828,
+    "f1": 0.7746,
+    "predikovanych_dvojic": 1138,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1012
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.7249,
+    "uplnost": 0.78,
+    "f1": 0.7514,
+    "predikovanych_dvojic": 1076,
+    "skutecnych_dvojic": 1000,
+    "skupin": 964
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7194,
+    "uplnost": 0.741,
+    "f1": 0.73,
+    "predikovanych_dvojic": 1030,
+    "skutecnych_dvojic": 1000,
+    "skupin": 922
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.7133,
+    "uplnost": 0.719,
+    "f1": 0.7161,
+    "predikovanych_dvojic": 1008,
+    "skutecnych_dvojic": 1000,
+    "skupin": 890
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.6963,
+    "uplnost": 0.674,
+    "f1": 0.685,
+    "predikovanych_dvojic": 968,
+    "skutecnych_dvojic": 1000,
+    "skupin": 842
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.6957,
+    "uplnost": 0.663,
+    "f1": 0.679,
+    "predikovanych_dvojic": 953,
+    "skutecnych_dvojic": 1000,
+    "skupin": 833
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.6812,
+    "uplnost": 0.611,
+    "f1": 0.6442,
+    "predikovanych_dvojic": 897,
+    "skutecnych_dvojic": 1000,
+    "skupin": 781
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.6792,
+    "uplnost": 0.58,
+    "f1": 0.6257,
+    "predikovanych_dvojic": 854,
+    "skutecnych_dvojic": 1000,
+    "skupin": 742
+   },
+   {
+    "vahy": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7133,
+    "uplnost": 0.535,
+    "f1": 0.6114,
+    "predikovanych_dvojic": 750,
+    "skutecnych_dvojic": 1000,
+    "skupin": 664
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.6,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.625,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.65,
+    "presnost": 0.7139,
+    "uplnost": 0.846,
+    "f1": 0.7744,
+    "predikovanych_dvojic": 1185,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.675,
+    "presnost": 0.7151,
+    "uplnost": 0.846,
+    "f1": 0.7751,
+    "predikovanych_dvojic": 1183,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.7,
+    "presnost": 0.713,
+    "uplnost": 0.847,
+    "f1": 0.7742,
+    "predikovanych_dvojic": 1188,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1032
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.725,
+    "presnost": 0.7195,
+    "uplnost": 0.844,
+    "f1": 0.7768,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.75,
+    "presnost": 0.7176,
+    "uplnost": 0.831,
+    "f1": 0.7702,
+    "predikovanych_dvojic": 1158,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1014
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.775,
+    "presnost": 0.7313,
+    "uplnost": 0.803,
+    "f1": 0.7655,
+    "predikovanych_dvojic": 1098,
+    "skutecnych_dvojic": 1000,
+    "skupin": 972
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.8,
+    "presnost": 0.7495,
+    "uplnost": 0.76,
+    "f1": 0.7547,
+    "predikovanych_dvojic": 1014,
+    "skutecnych_dvojic": 1000,
+    "skupin": 914
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.825,
+    "presnost": 0.7749,
+    "uplnost": 0.668,
+    "f1": 0.7175,
+    "predikovanych_dvojic": 862,
+    "skutecnych_dvojic": 1000,
+    "skupin": 786
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.85,
+    "presnost": 0.7886,
+    "uplnost": 0.511,
+    "f1": 0.6201,
+    "predikovanych_dvojic": 648,
+    "skutecnych_dvojic": 1000,
+    "skupin": 592
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.875,
+    "presnost": 0.9973,
+    "uplnost": 0.364,
+    "f1": 0.5333,
+    "predikovanych_dvojic": 365,
+    "skutecnych_dvojic": 1000,
+    "skupin": 365
+   },
+   {
+    "vahy": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.22,
+    "f1": 0.3607,
+    "predikovanych_dvojic": 220,
+    "skutecnych_dvojic": 1000,
+    "skupin": 220
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7136,
+    "uplnost": 0.842,
+    "f1": 0.7725,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7136,
+    "uplnost": 0.842,
+    "f1": 0.7725,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.7136,
+    "uplnost": 0.842,
+    "f1": 0.7725,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.7124,
+    "uplnost": 0.842,
+    "f1": 0.7718,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.7155,
+    "uplnost": 0.84,
+    "f1": 0.7728,
+    "predikovanych_dvojic": 1174,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7183,
+    "uplnost": 0.839,
+    "f1": 0.774,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7252,
+    "uplnost": 0.826,
+    "f1": 0.7723,
+    "predikovanych_dvojic": 1139,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1007
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.726,
+    "uplnost": 0.808,
+    "f1": 0.7648,
+    "predikovanych_dvojic": 1113,
+    "skutecnych_dvojic": 1000,
+    "skupin": 989
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.7246,
+    "uplnost": 0.75,
+    "f1": 0.7371,
+    "predikovanych_dvojic": 1035,
+    "skutecnych_dvojic": 1000,
+    "skupin": 917
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.7389,
+    "uplnost": 0.696,
+    "f1": 0.7168,
+    "predikovanych_dvojic": 942,
+    "skutecnych_dvojic": 1000,
+    "skupin": 852
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7432,
+    "uplnost": 0.602,
+    "f1": 0.6652,
+    "predikovanych_dvojic": 810,
+    "skutecnych_dvojic": 1000,
+    "skupin": 726
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.7658,
+    "uplnost": 0.474,
+    "f1": 0.5855,
+    "predikovanych_dvojic": 619,
+    "skutecnych_dvojic": 1000,
+    "skupin": 559
+   },
+   {
+    "vahy": [
+     0.5,
+     0.2,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.319,
+    "f1": 0.4837,
+    "predikovanych_dvojic": 319,
+    "skutecnych_dvojic": 1000,
+    "skupin": 319
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7173,
+    "uplnost": 0.845,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7173,
+    "uplnost": 0.845,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7155,
+    "uplnost": 0.845,
+    "f1": 0.7749,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7178,
+    "uplnost": 0.842,
+    "f1": 0.775,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7214,
+    "uplnost": 0.844,
+    "f1": 0.7779,
+    "predikovanych_dvojic": 1170,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7225,
+    "uplnost": 0.841,
+    "f1": 0.7773,
+    "predikovanych_dvojic": 1164,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.732,
+    "uplnost": 0.822,
+    "f1": 0.7744,
+    "predikovanych_dvojic": 1123,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1001
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.7313,
+    "uplnost": 0.792,
+    "f1": 0.7604,
+    "predikovanych_dvojic": 1083,
+    "skutecnych_dvojic": 1000,
+    "skupin": 971
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.7191,
+    "uplnost": 0.732,
+    "f1": 0.7255,
+    "predikovanych_dvojic": 1018,
+    "skutecnych_dvojic": 1000,
+    "skupin": 902
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.7173,
+    "uplnost": 0.703,
+    "f1": 0.7101,
+    "predikovanych_dvojic": 980,
+    "skutecnych_dvojic": 1000,
+    "skupin": 866
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.7118,
+    "uplnost": 0.642,
+    "f1": 0.6751,
+    "predikovanych_dvojic": 902,
+    "skutecnych_dvojic": 1000,
+    "skupin": 806
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.725,
+    "uplnost": 0.543,
+    "f1": 0.6209,
+    "predikovanych_dvojic": 749,
+    "skutecnych_dvojic": 1000,
+    "skupin": 667
+   },
+   {
+    "vahy": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.7647,
+    "uplnost": 0.468,
+    "f1": 0.5806,
+    "predikovanych_dvojic": 612,
+    "skutecnych_dvojic": 1000,
+    "skupin": 556
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7155,
+    "uplnost": 0.845,
+    "f1": 0.7749,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7146,
+    "uplnost": 0.844,
+    "f1": 0.774,
+    "predikovanych_dvojic": 1181,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7151,
+    "uplnost": 0.841,
+    "f1": 0.773,
+    "predikovanych_dvojic": 1176,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1034
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7195,
+    "uplnost": 0.844,
+    "f1": 0.7768,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1031
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7187,
+    "uplnost": 0.843,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1029
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.73,
+    "uplnost": 0.838,
+    "f1": 0.7803,
+    "predikovanych_dvojic": 1148,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1020
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7274,
+    "uplnost": 0.806,
+    "f1": 0.7647,
+    "predikovanych_dvojic": 1108,
+    "skutecnych_dvojic": 1000,
+    "skupin": 986
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.7165,
+    "uplnost": 0.748,
+    "f1": 0.7319,
+    "predikovanych_dvojic": 1044,
+    "skutecnych_dvojic": 1000,
+    "skupin": 924
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.7116,
+    "uplnost": 0.718,
+    "f1": 0.7148,
+    "predikovanych_dvojic": 1009,
+    "skutecnych_dvojic": 1000,
+    "skupin": 887
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.6999,
+    "uplnost": 0.674,
+    "f1": 0.6867,
+    "predikovanych_dvojic": 963,
+    "skutecnych_dvojic": 1000,
+    "skupin": 843
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.6983,
+    "uplnost": 0.655,
+    "f1": 0.676,
+    "predikovanych_dvojic": 938,
+    "skutecnych_dvojic": 1000,
+    "skupin": 822
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.6858,
+    "uplnost": 0.585,
+    "f1": 0.6314,
+    "predikovanych_dvojic": 853,
+    "skutecnych_dvojic": 1000,
+    "skupin": 751
+   },
+   {
+    "vahy": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7225,
+    "uplnost": 0.539,
+    "f1": 0.6174,
+    "predikovanych_dvojic": 746,
+    "skutecnych_dvojic": 1000,
+    "skupin": 664
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.6,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.625,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.65,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.675,
+    "presnost": 0.7139,
+    "uplnost": 0.846,
+    "f1": 0.7744,
+    "predikovanych_dvojic": 1185,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.7,
+    "presnost": 0.7144,
+    "uplnost": 0.848,
+    "f1": 0.7755,
+    "predikovanych_dvojic": 1187,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.725,
+    "presnost": 0.7137,
+    "uplnost": 0.845,
+    "f1": 0.7738,
+    "predikovanych_dvojic": 1184,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.75,
+    "presnost": 0.7195,
+    "uplnost": 0.844,
+    "f1": 0.7768,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.775,
+    "presnost": 0.7255,
+    "uplnost": 0.838,
+    "f1": 0.7777,
+    "predikovanych_dvojic": 1155,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1015
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.8,
+    "presnost": 0.7349,
+    "uplnost": 0.804,
+    "f1": 0.7679,
+    "predikovanych_dvojic": 1094,
+    "skutecnych_dvojic": 1000,
+    "skupin": 974
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.825,
+    "presnost": 0.7485,
+    "uplnost": 0.753,
+    "f1": 0.7507,
+    "predikovanych_dvojic": 1006,
+    "skutecnych_dvojic": 1000,
+    "skupin": 908
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.85,
+    "presnost": 0.7649,
+    "uplnost": 0.654,
+    "f1": 0.7051,
+    "predikovanych_dvojic": 855,
+    "skutecnych_dvojic": 1000,
+    "skupin": 775
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.875,
+    "presnost": 0.7912,
+    "uplnost": 0.519,
+    "f1": 0.6268,
+    "predikovanych_dvojic": 656,
+    "skutecnych_dvojic": 1000,
+    "skupin": 600
+   },
+   {
+    "vahy": [
+     0.6,
+     0.1,
+     0.3
+    ],
+    "prah": 0.9,
+    "presnost": 1.0,
+    "uplnost": 0.344,
+    "f1": 0.5119,
+    "predikovanych_dvojic": 344,
+    "skutecnych_dvojic": 1000,
+    "skupin": 344
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7116,
+    "uplnost": 0.839,
+    "f1": 0.7701,
+    "predikovanych_dvojic": 1179,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7116,
+    "uplnost": 0.839,
+    "f1": 0.7701,
+    "predikovanych_dvojic": 1179,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7116,
+    "uplnost": 0.839,
+    "f1": 0.7701,
+    "predikovanych_dvojic": 1179,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7116,
+    "uplnost": 0.839,
+    "f1": 0.7701,
+    "predikovanych_dvojic": 1179,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7095,
+    "uplnost": 0.84,
+    "f1": 0.7692,
+    "predikovanych_dvojic": 1184,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7138,
+    "uplnost": 0.838,
+    "f1": 0.7709,
+    "predikovanych_dvojic": 1174,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.717,
+    "uplnost": 0.836,
+    "f1": 0.7719,
+    "predikovanych_dvojic": 1166,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.7279,
+    "uplnost": 0.832,
+    "f1": 0.7765,
+    "predikovanych_dvojic": 1143,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1013
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.7303,
+    "uplnost": 0.807,
+    "f1": 0.7667,
+    "predikovanych_dvojic": 1105,
+    "skutecnych_dvojic": 1000,
+    "skupin": 983
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.7227,
+    "uplnost": 0.727,
+    "f1": 0.7248,
+    "predikovanych_dvojic": 1006,
+    "skutecnych_dvojic": 1000,
+    "skupin": 894
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.7329,
+    "uplnost": 0.686,
+    "f1": 0.7087,
+    "predikovanych_dvojic": 936,
+    "skutecnych_dvojic": 1000,
+    "skupin": 848
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.7411,
+    "uplnost": 0.604,
+    "f1": 0.6656,
+    "predikovanych_dvojic": 815,
+    "skutecnych_dvojic": 1000,
+    "skupin": 735
+   },
+   {
+    "vahy": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.7663,
+    "uplnost": 0.469,
+    "f1": 0.5819,
+    "predikovanych_dvojic": 612,
+    "skutecnych_dvojic": 1000,
+    "skupin": 554
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7148,
+    "uplnost": 0.842,
+    "f1": 0.7732,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7148,
+    "uplnost": 0.842,
+    "f1": 0.7732,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7148,
+    "uplnost": 0.842,
+    "f1": 0.7732,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7133,
+    "uplnost": 0.841,
+    "f1": 0.7719,
+    "predikovanych_dvojic": 1179,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1033
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7148,
+    "uplnost": 0.842,
+    "f1": 0.7732,
+    "predikovanych_dvojic": 1178,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1030
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.7186,
+    "uplnost": 0.84,
+    "f1": 0.7746,
+    "predikovanych_dvojic": 1169,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1029
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7292,
+    "uplnost": 0.84,
+    "f1": 0.7807,
+    "predikovanych_dvojic": 1152,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1024
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.7303,
+    "uplnost": 0.826,
+    "f1": 0.7752,
+    "predikovanych_dvojic": 1131,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1007
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.7218,
+    "uplnost": 0.768,
+    "f1": 0.7442,
+    "predikovanych_dvojic": 1064,
+    "skutecnych_dvojic": 1000,
+    "skupin": 942
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.7157,
+    "uplnost": 0.72,
+    "f1": 0.7178,
+    "predikovanych_dvojic": 1006,
+    "skutecnych_dvojic": 1000,
+    "skupin": 892
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.7107,
+    "uplnost": 0.683,
+    "f1": 0.6966,
+    "predikovanych_dvojic": 961,
+    "skutecnych_dvojic": 1000,
+    "skupin": 849
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.7037,
+    "uplnost": 0.634,
+    "f1": 0.667,
+    "predikovanych_dvojic": 901,
+    "skutecnych_dvojic": 1000,
+    "skupin": 799
+   },
+   {
+    "vahy": [
+     0.6,
+     0.3,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7217,
+    "uplnost": 0.542,
+    "f1": 0.6191,
+    "predikovanych_dvojic": 751,
+    "skutecnych_dvojic": 1000,
+    "skupin": 671
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.6,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.625,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.65,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.675,
+    "presnost": 0.7149,
+    "uplnost": 0.845,
+    "f1": 0.7745,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.7,
+    "presnost": 0.7154,
+    "uplnost": 0.847,
+    "f1": 0.7756,
+    "predikovanych_dvojic": 1184,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.725,
+    "presnost": 0.7148,
+    "uplnost": 0.847,
+    "f1": 0.7753,
+    "predikovanych_dvojic": 1185,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1031
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.75,
+    "presnost": 0.7137,
+    "uplnost": 0.845,
+    "f1": 0.7738,
+    "predikovanych_dvojic": 1184,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.775,
+    "presnost": 0.7187,
+    "uplnost": 0.843,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1173,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1027
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.8,
+    "presnost": 0.7332,
+    "uplnost": 0.841,
+    "f1": 0.7834,
+    "predikovanych_dvojic": 1147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1013
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.825,
+    "presnost": 0.7372,
+    "uplnost": 0.794,
+    "f1": 0.7646,
+    "predikovanych_dvojic": 1077,
+    "skutecnych_dvojic": 1000,
+    "skupin": 961
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.85,
+    "presnost": 0.7447,
+    "uplnost": 0.741,
+    "f1": 0.7429,
+    "predikovanych_dvojic": 995,
+    "skutecnych_dvojic": 1000,
+    "skupin": 895
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.875,
+    "presnost": 0.7621,
+    "uplnost": 0.647,
+    "f1": 0.6998,
+    "predikovanych_dvojic": 849,
+    "skutecnych_dvojic": 1000,
+    "skupin": 771
+   },
+   {
+    "vahy": [
+     0.7,
+     0.1,
+     0.2
+    ],
+    "prah": 0.9,
+    "presnost": 0.7912,
+    "uplnost": 0.523,
+    "f1": 0.6297,
+    "predikovanych_dvojic": 661,
+    "skutecnych_dvojic": 1000,
+    "skupin": 605
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7102,
+    "uplnost": 0.838,
+    "f1": 0.7688,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7102,
+    "uplnost": 0.838,
+    "f1": 0.7688,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7102,
+    "uplnost": 0.838,
+    "f1": 0.7688,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7102,
+    "uplnost": 0.838,
+    "f1": 0.7688,
+    "predikovanych_dvojic": 1180,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1036
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7107,
+    "uplnost": 0.84,
+    "f1": 0.7699,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1034
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.7074,
+    "uplnost": 0.839,
+    "f1": 0.7676,
+    "predikovanych_dvojic": 1186,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7129,
+    "uplnost": 0.837,
+    "f1": 0.77,
+    "predikovanych_dvojic": 1174,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1026
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.7207,
+    "uplnost": 0.836,
+    "f1": 0.7741,
+    "predikovanych_dvojic": 1160,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1022
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.7305,
+    "uplnost": 0.835,
+    "f1": 0.7793,
+    "predikovanych_dvojic": 1143,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1015
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.7247,
+    "uplnost": 0.779,
+    "f1": 0.7508,
+    "predikovanych_dvojic": 1075,
+    "skutecnych_dvojic": 1000,
+    "skupin": 953
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.7205,
+    "uplnost": 0.714,
+    "f1": 0.7172,
+    "predikovanych_dvojic": 991,
+    "skutecnych_dvojic": 1000,
+    "skupin": 883
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.7203,
+    "uplnost": 0.667,
+    "f1": 0.6926,
+    "predikovanych_dvojic": 926,
+    "skutecnych_dvojic": 1000,
+    "skupin": 828
+   },
+   {
+    "vahy": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7416,
+    "uplnost": 0.594,
+    "f1": 0.6596,
+    "predikovanych_dvojic": 801,
+    "skutecnych_dvojic": 1000,
+    "skupin": 723
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.6,
+    "presnost": 0.7115,
+    "uplnost": 0.841,
+    "f1": 0.7709,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.625,
+    "presnost": 0.7115,
+    "uplnost": 0.841,
+    "f1": 0.7709,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.65,
+    "presnost": 0.7115,
+    "uplnost": 0.841,
+    "f1": 0.7709,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.675,
+    "presnost": 0.7115,
+    "uplnost": 0.841,
+    "f1": 0.7709,
+    "predikovanych_dvojic": 1182,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1038
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.7,
+    "presnost": 0.7117,
+    "uplnost": 0.842,
+    "f1": 0.7714,
+    "predikovanych_dvojic": 1183,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1037
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.725,
+    "presnost": 0.7122,
+    "uplnost": 0.844,
+    "f1": 0.7725,
+    "predikovanych_dvojic": 1185,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1035
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.75,
+    "presnost": 0.7091,
+    "uplnost": 0.841,
+    "f1": 0.7694,
+    "predikovanych_dvojic": 1186,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.775,
+    "presnost": 0.7103,
+    "uplnost": 0.841,
+    "f1": 0.7701,
+    "predikovanych_dvojic": 1184,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1028
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.8,
+    "presnost": 0.72,
+    "uplnost": 0.841,
+    "f1": 0.7758,
+    "predikovanych_dvojic": 1168,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1024
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.825,
+    "presnost": 0.7291,
+    "uplnost": 0.829,
+    "f1": 0.7759,
+    "predikovanych_dvojic": 1137,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1007
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.85,
+    "presnost": 0.7296,
+    "uplnost": 0.788,
+    "f1": 0.7577,
+    "predikovanych_dvojic": 1080,
+    "skutecnych_dvojic": 1000,
+    "skupin": 956
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.875,
+    "presnost": 0.7436,
+    "uplnost": 0.725,
+    "f1": 0.7342,
+    "predikovanych_dvojic": 975,
+    "skutecnych_dvojic": 1000,
+    "skupin": 881
+   },
+   {
+    "vahy": [
+     0.8,
+     0.1,
+     0.1
+    ],
+    "prah": 0.9,
+    "presnost": 0.7515,
+    "uplnost": 0.635,
+    "f1": 0.6883,
+    "predikovanych_dvojic": 845,
+    "skutecnych_dvojic": 1000,
+    "skupin": 765
+   }
+  ],
+  "pocet_sousedu": [
+   {
+    "pocet_sousedu": 8,
+    "presnost": 0.7352,
+    "uplnost": 0.805,
+    "f1": 0.7685,
+    "predikovanych_dvojic": 1095,
+    "skutecnych_dvojic": 1000,
+    "skupin": 957
+   },
+   {
+    "pocet_sousedu": 16,
+    "presnost": 0.7332,
+    "uplnost": 0.841,
+    "f1": 0.7834,
+    "predikovanych_dvojic": 1147,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1013
+   },
+   {
+    "pocet_sousedu": 32,
+    "presnost": 0.7187,
+    "uplnost": 0.866,
+    "f1": 0.7855,
+    "predikovanych_dvojic": 1205,
+    "skutecnych_dvojic": 1000,
+    "skupin": 1053
+   }
+  ]
+ },
+ "kalibrace_bez_semantiky": {
+  "prah": 0.3,
+  "f1_kalibrace": 0.7768
+ },
+ "test_varianty": [
+  {
+   "metoda": "Sémantická, práh 0,85",
+   "presnost": 0.0015,
+   "uplnost": 0.97,
+   "f1": 0.0029,
+   "predikovanych_dvojic": 667442,
+   "skutecnych_dvojic": 1000,
+   "skupin": 57
+  },
+  {
+   "metoda": "Sémantická, práh 0,70",
+   "presnost": 0.0006,
+   "uplnost": 1.0,
+   "f1": 0.0012,
+   "predikovanych_dvojic": 1734690,
+   "skutecnych_dvojic": 1000,
+   "skupin": 26
+  },
+  {
+   "metoda": "Lexikální, práh 0,85",
+   "presnost": 0.0021,
+   "uplnost": 0.69,
+   "f1": 0.0043,
+   "predikovanych_dvojic": 323573,
+   "skutecnych_dvojic": 1000,
+   "skupin": 116
+  },
+  {
+   "metoda": "Hybridní bez atributů a druhu komponenty, tranzitivní",
+   "presnost": 0.0015,
+   "uplnost": 0.919,
+   "f1": 0.0029,
+   "predikovanych_dvojic": 622620,
+   "skutecnych_dvojic": 1000,
+   "skupin": 83
+  },
+  {
+   "metoda": "Sémantická + úplné propojení, práh 0,85",
+   "presnost": 0.2008,
+   "uplnost": 0.549,
+   "f1": 0.2941,
+   "predikovanych_dvojic": 2734,
+   "skutecnych_dvojic": 1000,
+   "skupin": 2394
+  },
+  {
+   "metoda": "Pravidlová, tranzitivní",
+   "presnost": 0.2041,
+   "uplnost": 0.924,
+   "f1": 0.3344,
+   "predikovanych_dvojic": 4527,
+   "skutecnych_dvojic": 1000,
+   "skupin": 912
+  },
+  {
+   "metoda": "Hybridní, tranzitivní",
+   "presnost": 0.3092,
+   "uplnost": 0.91,
+   "f1": 0.4616,
+   "predikovanych_dvojic": 2943,
+   "skutecnych_dvojic": 1000,
+   "skupin": 942
+  },
+  {
+   "metoda": "Pravidlová + úplné propojení",
+   "presnost": 0.684,
+   "uplnost": 0.857,
+   "f1": 0.7608,
+   "predikovanych_dvojic": 1253,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1085
+  },
+  {
+   "metoda": "Hybridní + úplné propojení bez sémantické složky",
+   "presnost": 0.6911,
+   "uplnost": 0.857,
+   "f1": 0.7652,
+   "predikovanych_dvojic": 1240,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1090
+  },
+  {
+   "metoda": "Hybridní + úplné propojení bez druhu komponenty",
+   "presnost": 0.6516,
+   "uplnost": 0.881,
+   "f1": 0.7491,
+   "predikovanych_dvojic": 1352,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1176
+  },
+  {
+   "metoda": "Hybridní + úplné propojení (zvolená)",
+   "presnost": 0.7099,
+   "uplnost": 0.854,
+   "f1": 0.7753,
+   "predikovanych_dvojic": 1203,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1069
+  }
+ ],
+ "doby_test_s": {
+  "vektory": 0.9,
+  "index": 0.1,
+  "rozhodnuti_a_shlukovani": 1.1
+ },
+ "test_podle_typu": {
+  "interpunkce": {
+   "odhaleno": 123,
+   "celkem": 124
+  },
+  "překlad": {
+   "odhaleno": 228,
+   "celkem": 296
+  },
+  "slovosled": {
+   "odhaleno": 153,
+   "celkem": 153
+  },
+  "zkrácený popis": {
+   "odhaleno": 35,
+   "celkem": 67
+  },
+  "zkratka": {
+   "odhaleno": 106,
+   "celkem": 127
+  },
+  "jednotky": {
+   "odhaleno": 23,
+   "celkem": 23
+  },
+  "překlep": {
+   "odhaleno": 63,
+   "celkem": 79
+  },
+  "kombinovaná": {
+   "odhaleno": 38,
+   "celkem": 45
+  },
+  "bez diakritiky": {
+   "odhaleno": 85,
+   "celkem": 86
+  }
+ },
+ "test_podle_typu_pravidlova": {
+  "interpunkce": {
+   "odhaleno": 122,
+   "celkem": 124
+  },
+  "překlad": {
+   "odhaleno": 235,
+   "celkem": 296
+  },
+  "slovosled": {
+   "odhaleno": 153,
+   "celkem": 153
+  },
+  "zkrácený popis": {
+   "odhaleno": 33,
+   "celkem": 67
+  },
+  "zkratka": {
+   "odhaleno": 105,
+   "celkem": 127
+  },
+  "jednotky": {
+   "odhaleno": 23,
+   "celkem": 23
+  },
+  "překlep": {
+   "odhaleno": 62,
+   "celkem": 79
+  },
+  "kombinovaná": {
+   "odhaleno": 38,
+   "celkem": 45
+  },
+  "bez diakritiky": {
+   "odhaleno": 86,
+   "celkem": 86
+  }
+ },
+ "test_uplnost_zachytu": {
+  "interpunkce": {
+   "zachyceno": 124,
+   "celkem": 124
+  },
+  "překlad": {
+   "zachyceno": 260,
+   "celkem": 296
+  },
+  "slovosled": {
+   "zachyceno": 153,
+   "celkem": 153
+  },
+  "zkrácený popis": {
+   "zachyceno": 64,
+   "celkem": 67
+  },
+  "zkratka": {
+   "zachyceno": 127,
+   "celkem": 127
+  },
+  "jednotky": {
+   "zachyceno": 23,
+   "celkem": 23
+  },
+  "překlep": {
+   "zachyceno": 79,
+   "celkem": 79
+  },
+  "kombinovaná": {
+   "zachyceno": 45,
+   "celkem": 45
+  },
+  "bez diakritiky": {
+   "zachyceno": 86,
+   "celkem": 86
+  }
+ },
+ "test_podle_typu_bez_semantiky": {
+  "interpunkce": {
+   "odhaleno": 123,
+   "celkem": 124
+  },
+  "překlad": {
+   "odhaleno": 231,
+   "celkem": 296
+  },
+  "slovosled": {
+   "odhaleno": 153,
+   "celkem": 153
+  },
+  "zkrácený popis": {
+   "odhaleno": 33,
+   "celkem": 67
+  },
+  "zkratka": {
+   "odhaleno": 107,
+   "celkem": 127
+  },
+  "jednotky": {
+   "odhaleno": 23,
+   "celkem": 23
+  },
+  "překlep": {
+   "odhaleno": 63,
+   "celkem": 79
+  },
+  "kombinovaná": {
+   "odhaleno": 38,
+   "celkem": 45
+  },
+  "bez diakritiky": {
+   "odhaleno": 86,
+   "celkem": 86
+  }
+ },
+ "kalibrace_zvolene": {
+  "presnost": 0.7187,
+  "uplnost": 0.866,
+  "f1": 0.7855,
+  "predikovanych_dvojic": 1205,
+  "skutecnych_dvojic": 1000,
+  "skupin": 1053
+ },
+ "test_citlivost": [
+  {
+   "prah": 0.6,
+   "presnost": 0.6932,
+   "uplnost": 0.863,
+   "f1": 0.7688,
+   "predikovanych_dvojic": 1245,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1091
+  },
+  {
+   "prah": 0.625,
+   "presnost": 0.6932,
+   "uplnost": 0.863,
+   "f1": 0.7688,
+   "predikovanych_dvojic": 1245,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1091
+  },
+  {
+   "prah": 0.65,
+   "presnost": 0.6932,
+   "uplnost": 0.863,
+   "f1": 0.7688,
+   "predikovanych_dvojic": 1245,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1091
+  },
+  {
+   "prah": 0.675,
+   "presnost": 0.6932,
+   "uplnost": 0.863,
+   "f1": 0.7688,
+   "predikovanych_dvojic": 1245,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1091
+  },
+  {
+   "prah": 0.7,
+   "presnost": 0.6918,
+   "uplnost": 0.864,
+   "f1": 0.7683,
+   "predikovanych_dvojic": 1249,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1089
+  },
+  {
+   "prah": 0.725,
+   "presnost": 0.6937,
+   "uplnost": 0.863,
+   "f1": 0.7692,
+   "predikovanych_dvojic": 1244,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1088
+  },
+  {
+   "prah": 0.75,
+   "presnost": 0.7005,
+   "uplnost": 0.863,
+   "f1": 0.7733,
+   "predikovanych_dvojic": 1232,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1084
+  },
+  {
+   "prah": 0.775,
+   "presnost": 0.7053,
+   "uplnost": 0.859,
+   "f1": 0.7746,
+   "predikovanych_dvojic": 1218,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1080
+  },
+  {
+   "prah": 0.8,
+   "presnost": 0.7099,
+   "uplnost": 0.854,
+   "f1": 0.7753,
+   "predikovanych_dvojic": 1203,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1069
+  },
+  {
+   "prah": 0.825,
+   "presnost": 0.7194,
+   "uplnost": 0.81,
+   "f1": 0.762,
+   "predikovanych_dvojic": 1126,
+   "skutecnych_dvojic": 1000,
+   "skupin": 1006
+  },
+  {
+   "prah": 0.85,
+   "presnost": 0.7429,
+   "uplnost": 0.754,
+   "f1": 0.7484,
+   "predikovanych_dvojic": 1015,
+   "skutecnych_dvojic": 1000,
+   "skupin": 927
+  },
+  {
+   "prah": 0.875,
+   "presnost": 0.7683,
+   "uplnost": 0.663,
+   "f1": 0.7118,
+   "predikovanych_dvojic": 863,
+   "skutecnych_dvojic": 1000,
+   "skupin": 801
+  },
+  {
+   "prah": 0.9,
+   "presnost": 0.7935,
+   "uplnost": 0.534,
+   "f1": 0.6384,
+   "predikovanych_dvojic": 673,
+   "skutecnych_dvojic": 1000,
+   "skupin": 625
+  },
+  {
+   "prah": 0.925,
+   "presnost": 0.9407,
+   "uplnost": 0.333,
+   "f1": 0.4919,
+   "predikovanych_dvojic": 354,
+   "skutecnych_dvojic": 1000,
+   "skupin": 350
+  },
+  {
+   "prah": 0.95,
+   "presnost": 1.0,
+   "uplnost": 0.178,
+   "f1": 0.3022,
+   "predikovanych_dvojic": 178,
+   "skutecnych_dvojic": 1000,
+   "skupin": 178
+  }
+ ],
+ "kalibrace_podle_typu": {
+  "překlad": {
+   "odhaleno": 263,
+   "celkem": 323
+  },
+  "překlep": {
+   "odhaleno": 60,
+   "celkem": 73
+  },
+  "slovosled": {
+   "odhaleno": 125,
+   "celkem": 125
+  },
+  "jednotky": {
+   "odhaleno": 25,
+   "celkem": 25
+  },
+  "zkratka": {
+   "odhaleno": 108,
+   "celkem": 128
+  },
+  "interpunkce": {
+   "odhaleno": 122,
+   "celkem": 122
+  },
+  "kombinovaná": {
+   "odhaleno": 43,
+   "celkem": 54
+  },
+  "zkrácený popis": {
+   "odhaleno": 34,
+   "celkem": 63
+  },
+  "bez diakritiky": {
+   "odhaleno": 86,
+   "celkem": 87
+  }
+ }
+}
