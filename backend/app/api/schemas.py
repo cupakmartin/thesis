@@ -32,9 +32,9 @@ class PozadavekDeduplikace(BaseModel):
         default="hybridni",
         description="semanticka | lexikalni | hybridni | pravidlova",
     )
-    prah_rozhodnuti: float = Field(default=0.72, ge=0.0, le=1.0)
+    prah_rozhodnuti: float = Field(default=0.80, ge=0.0, le=1.0)
     prah_kandidatu: float = Field(default=0.55, ge=0.0, le=1.0)
-    pocet_sousedu: int = Field(default=16, ge=1, le=100)
+    pocet_sousedu: int = Field(default=32, ge=1, le=100)
     uplatnit_atributy: bool = True
     omezit_na_tridu_iso: bool = False
     prisne_shlukovani: bool = True

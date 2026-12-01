@@ -23,9 +23,9 @@ const NA_STRANKU = 10;
 
 const VYCHOZI: NastaveniDeduplikace = {
   metoda: "hybridni",
-  prah_rozhodnuti: 0.72,
+  prah_rozhodnuti: 0.8,
   prah_kandidatu: 0.55,
-  pocet_sousedu: 16,
+  pocet_sousedu: 32,
   uplatnit_atributy: true,
   omezit_na_tridu_iso: false,
   prisne_shlukovani: true,
@@ -200,8 +200,8 @@ export default function Deduplikace() {
                 />
                 <p className="mt-1 text-xs text-textSlaby">
                   Vyšší hodnota nachází více mezijazyčných duplicit za cenu nižší
-                  přesnosti. Měřeno: 8 sousedů → 61 % překladových duplicit,
-                  50 sousedů → 80 %.
+                  přesnosti. Měřeno na kalibračním katalogu: 8 sousedů → úplnost
+                  80,5 %, 32 sousedů → 86,6 %.
                 </p>
               </div>
 

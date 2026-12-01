@@ -59,9 +59,9 @@ class NastaveniDeduplikace:
     prah_kandidatu: float = 0.55
     prah_rozhodnuti: float = 0.72
     pocet_sousedu: int = 8
-    vaha_semanticka: float = 0.50
-    vaha_lexikalni: float = 0.20
-    vaha_atributu: float = 0.30
+    vaha_semanticka: float = 0.70
+    vaha_lexikalni: float = 0.10
+    vaha_atributu: float = 0.20
     uplatnit_atributy: bool = True
     uplatnit_druh_komponenty: bool = True
     omezit_na_tridu_iso: bool = False

@@ -33,7 +33,7 @@ Node.js je potřeba pouze při úpravách uživatelského rozhraní. Sestavené 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-ollama pull translategemma:12b
+ollama pull gemma2:9b
 ```
 
 ### 2. Příprava dat
@@ -69,7 +69,7 @@ Jazykový model běží přes Ollamu, embedding model je uložen v adresáři pr
 
 Aplikace nevyžaduje placené API ani předplatné. Nároky na vlastní hardware a dobu zpracování ale zůstávají.
 
-Výchozí jazykový model je `translategemma:12b`, model Gemma 3 doladěný pro překlad mezi 55 jazyky. Samostatná slova překládá správně v 50 z 51 případů (`gemma2:9b` 39, `mistral:7b` 25) a s glosářem dodrží 92 % závazných termínů. Potřebuje přibližně 10 GB paměti; na slabším počítači lze použít `translategemma:4b`. Jiný model lze stáhnout například takto:
+Výchozí jazykový model je `gemma2:9b`. Na testovací sadě 112 vět s 221 závaznými termíny dodržel s glosářem 220 termínů (99,5 %) a dosáhl nejvyššího skóre chrF 81,9 z pěti porovnávaných modelů (`translategemma:12b` 97,7 % a 79,3). Výsledky měření jsou v adresáři `data/vyhodnoceni`. Jiný model lze stáhnout například takto:
 
 ```powershell
 ollama pull qwen2.5:7b

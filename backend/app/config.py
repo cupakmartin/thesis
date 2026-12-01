@@ -41,18 +41,18 @@ class Nastaveni(BaseSettings):
     hnsw_ef_construction: int = Field(default=200, description="Šířka prohledávání při stavbě")
     hnsw_ef_search: int = Field(default=64, description="Šířka prohledávání při dotazu")
 
-    prah_podobnosti: float = Field(default=0.72, ge=0.0, le=1.0)
+    prah_podobnosti: float = Field(default=0.80, ge=0.0, le=1.0)
 
     prah_kandidatu: float = Field(default=0.55, ge=0.0, le=1.0)
 
-    pocet_sousedu: int = Field(default=16, ge=1, le=100)
+    pocet_sousedu: int = Field(default=32, ge=1, le=100)
 
     omezit_na_tridu_iso: bool = False
 
     prisne_shlukovani: bool = True
 
     ollama_url: str = "http://localhost:11434"
-    model_llm: str = "translategemma:12b"
+    model_llm: str = "gemma2:9b"
 
     temperature: float = Field(default=0.1, ge=0.0, le=2.0)
     max_tokenu_odpovedi: int = 2048
